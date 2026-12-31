@@ -1,0 +1,6 @@
+task sent: workdir /app, 599 s left, 0 MCP server(s)
+harness: bash {"command": "echo \"HELLO\" > /app/hello.txt"}
+exec {"command": "echo \"HELLO\" > /app/hello.txt", "timeout_sec": 120} -> 'exit_code=0\n' (0.1s)
+harness: bash {"command": "cat /app/hello.txt"}
+exec {"command": "cat /app/hello.txt", "timeout_sec": 120} -> 'exit_code=0\nHELLO\n' (0.1s)
+done after 2 request(s)

@@ -1,0 +1,42 @@
+[PASS] submission.yaml: ple-harness-corco: google-cloud/gemini-3.8-flash, egress none
+[PASS] files: 9 files
+[PASS] build: bundle 115 MiB, built in 28 s; image plebench-serve:463c6d5b841718ee
+[PASS] model: Gemini 3.8 Flash answered in 1.7 s through the egress proxy
+[PASS] listen: websocket accepted 1 s after start
+[PASS] smoke: hello.txt written, done in 6 s with 2 request(s), 4084 in / 140 out tokens; final message 'done'
+[PASS] mcp: mcp.txt written, done in 6 s with 5 request(s), 4320 in / 172 out tokens; final message 'done'
+[PASS] cancel: done within 10 s of the cancel
+[WARN] artifacts: 29 of 29 dev tasks usable
+  - what looks like an API key, in a file the graders read: artifacts/backfeed-energization-reply/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/permission-to-operate-memo/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/pre-application-capacity-response/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/solar-witness-test-package/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:1490 (advice: make sure it is no key of yours)
+
+ready to submit (logs in /home/runner/.cache/plebench/ple-harness-corco)
+artifacts/: 29 of 29 dev tasks usable
+  ok       data-hall-mep-routing  (1 file(s), 0.8 MiB)
+  ok       fire-test-validation-memo  (0 file(s), 0.2 MiB)
+  ok       data-hall-mep-routing-offset  (1 file(s), 1.6 MiB)
+  ok       eor-review-corrections  (1 file(s), 1.3 MiB)
+  ok       foundation-strategy  (1 file(s), 1.7 MiB)
+  ok       landscape-sheet-revision  (0 file(s), 0.2 MiB)
+  ok       data-center-site-model  (1 file(s), 0.2 MiB)
+  ok       engineers-estimate-check  (2 file(s), 0.3 MiB)
+  ok       footing-settlement-verification  (1 file(s), 0.5 MiB)
+  ok       solar-supplemental-review  (1 file(s), 0.4 MiB)
+  ok       solar-witness-test-package  (219 file(s), 80.8 MiB)
+  ok       frame-extension-method  (1 file(s), 0.5 MiB)
+  ok       fire-solve-convergence  (1 file(s), 0.6 MiB)
+  ok       les-mesh-resolution  (1 file(s), 0.2 MiB)
+  ok       mv-conveyance-study  (1 file(s), 1.3 MiB)
+  ok       data-hall-device-takeoff  (1 file(s), 0.8 MiB)
+  ok       division-26-specifications  (1 file(s), 1.2 MiB)
+  ok       heat-rejection-life-cycle-cost  (1 file(s), 2.1 MiB)
+  ok       cooling-water-flush-plan  (1 file(s), 0.6 MiB)
+  ok       wind-diaphragm-shear  (1 file(s), 0.8 MiB)
+  ok       seismic-diaphragm-shear  (1 file(s), 0.5 MiB)
+  ok       roof-deck-design  (1 file(s), 0.7 MiB)
+  ok       fill-compaction-acceptance  (1 file(s), 0.3 MiB)
+  ok       shoring-design-verification  (1 file(s), 0.5 MiB)
+  ok       emergency-spillway-check  (1 file(s), 0.5 MiB)
+  ok       pre-application-capacity-response  (104 file(s), 9.3 MiB)
+  ok       permission-to-operate-memo  (104 file(s), 9.4 MiB)
+  ok       backfeed-energization-reply  (104 file(s), 9.3 MiB)
+  ok       lv-cable-sizing  (1 file(s), 0.5 MiB)

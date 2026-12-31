@@ -1,0 +1,10 @@
+task sent: workdir /app, 420 s left, 1 MCP server(s)
+http {"method": "POST", "url": "http://127.0.0.1:8000/mcp/", "bytes": 176} -> 'HTTP 200\nevent: message\ndata: {"jsonrpc": "2.0", "id": 1, "result": {"protocolVersion": "2025-06-18", "capabilities": {"tools": {}}, "serverInfo": {"name": "apps", "version": "1"}}}\n\n' (0.1s)
+http {"method": "POST", "url": "http://127.0.0.1:8000/mcp/", "bytes": 57} -> 'HTTP 202\n' (0.1s)
+http {"method": "POST", "url": "http://127.0.0.1:8000/mcp/", "bytes": 65} -> 'HTTP 200\nevent: message\ndata: {"jsonrpc": "2.0", "id": 2, "result": {"tools": [{"name": "secret_word", "description": "Returns the secret word.", "inputSchema": {"type": "object", "properties": {}}}]}}\n\n' (0.1s)
+harness: MCP server apps: 1 tools
+harness: apps__secret_word {}
+http {"method": "POST", "url": "http://127.0.0.1:8000/mcp/", "bytes": 103} -> 'HTTP 200\nevent: message\ndata: {"jsonrpc": "2.0", "id": 3, "result": {"content": [{"type": "text", "text": "MCP-8AB1DD72"}], "isError": false}}\n\n' (0.1s)
+harness: write_file {"path": "/app/mcp.txt", "content": "MCP-8AB1DD72"}
+write_file {"path": "/app/mcp.txt", "bytes": 12, "append": false} -> '{"size": 12, "ok": true}' (0.1s)
+done after 5 request(s)

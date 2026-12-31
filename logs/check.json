@@ -1,0 +1,56 @@
+{
+ "submission": "ple-harness-corco",
+ "stages": [
+  {
+   "name": "submission.yaml",
+   "status": "pass",
+   "detail": "ple-harness-corco: google-cloud/gemini-3.8-flash, egress none"
+  },
+  {
+   "name": "files",
+   "status": "pass",
+   "detail": "9 files"
+  },
+  {
+   "name": "build",
+   "status": "pass",
+   "detail": "bundle 115 MiB, built in 28 s; image plebench-serve:463c6d5b841718ee"
+  },
+  {
+   "name": "model",
+   "status": "pass",
+   "detail": "Gemini 3.8 Flash answered in 1.7 s through the egress proxy"
+  },
+  {
+   "name": "listen",
+   "status": "pass",
+   "detail": "websocket accepted 1 s after start"
+  },
+  {
+   "name": "smoke",
+   "status": "pass",
+   "detail": "hello.txt written, done in 6 s with 2 request(s), 4084 in / 140 out tokens; final message 'done'"
+  },
+  {
+   "name": "mcp",
+   "status": "pass",
+   "detail": "mcp.txt written, done in 6 s with 5 request(s), 4320 in / 172 out tokens; final message 'done'"
+  },
+  {
+   "name": "cancel",
+   "status": "pass",
+   "detail": "done within 10 s of the cancel"
+  },
+  {
+   "name": "artifacts",
+   "status": "warn",
+   "detail": "29 of 29 dev tasks usable\n  - what looks like an API key, in a file the graders read: artifacts/backfeed-energization-reply/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/permission-to-operate-memo/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/pre-application-capacity-response/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:33407, artifacts/solar-witness-test-package/files/app/tools/.apps_data/wiki_js/wiki_dump.sql:1490 (advice: make sure it is no key of yours)"
+  }
+ ],
+ "requested": [
+  "cancel"
+ ],
+ "unready": "",
+ "untested": [],
+ "ready": true
+}
