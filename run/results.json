@@ -1,0 +1,36 @@
+{
+  "submission": "ple-harness-corco",
+  "model": "google-cloud/gemini-3.8-flash",
+  "score": 0.0,
+  "complete": false,
+  "unmeasured": [
+    "engineers-estimate-check"
+  ],
+  "judge_model": "claude-opus-5-5",
+  "date": "2026-12-31T04:17:18Z",
+  "submission_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "engineers-estimate-check",
+      "score": 0.0,
+      "reward": null,
+      "measured": false,
+      "status": "grader failed: APIStatusError: HTTP 403: error code: 1010 (3 gradings of its deliverables)",
+      "kind": "grader failed",
+      "seconds": 285,
+      "trial": "attempt2/jobs/dev/engineers-estimate-check__br9wTV7",
+      "tokens": {
+        "input": 673145,
+        "cache": 529920,
+        "output": 45802
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
