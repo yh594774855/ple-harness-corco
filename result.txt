@@ -1,0 +1,15 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 34 files:   0%|          | 0/34 [00:00<?, ?it/s]Fetching 34 files:   9%|▉         | 3/34 [00:00<00:01, 20.87it/s]Fetching 34 files:  18%|█▊        | 6/34 [00:00<00:01, 18.27it/s]Fetching 34 files:  56%|█████▌    | 19/34 [00:00<00:00, 55.65it/s]Fetching 34 files:  91%|█████████ | 31/34 [00:00<00:00, 76.50it/s]Fetching 34 files: 100%|██████████| 34/34 [00:00<00:00, 63.24it/s]
+building ple-harness-corco ...
+building data-hall-mep-routing-offset's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                          score  status
+data-hall-mep-routing-offset  0.000  ok (5830 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
