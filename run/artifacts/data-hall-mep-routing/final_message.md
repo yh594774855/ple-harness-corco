@@ -1,0 +1,1 @@
+Let me analyze A-101's panel the same way — it should hold the equipment (racks, CRAHs, PDUs, containment).

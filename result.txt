@@ -1,0 +1,49 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 34 files:   0%|          | 0/34 [00:00<?, ?it/s]Fetching 34 files:   3%|▎         | 1/34 [00:00<00:03,  8.87it/s]Fetching 34 files:   6%|▌         | 2/34 [00:00<00:03,  8.97it/s]Fetching 34 files:   9%|▉         | 3/34 [00:00<00:03,  9.22it/s]Fetching 34 files:  12%|█▏        | 4/34 [00:00<00:03,  9.36it/s]Fetching 34 files:  15%|█▍        | 5/34 [00:00<00:03,  8.70it/s]Fetching 34 files:  32%|███▏      | 11/34 [00:00<00:01, 22.61it/s]Fetching 34 files:  50%|█████     | 17/34 [00:00<00:00, 32.70it/s]Fetching 34 files:  74%|███████▎  | 25/34 [00:00<00:00, 45.21it/s]Fetching 34 files:  94%|█████████▍| 32/34 [00:01<00:00, 52.09it/s]Fetching 34 files: 100%|██████████| 34/34 [00:01<00:00, 32.86it/s]
+building ple-harness-corco ...
+building data-hall-mep-routing's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                   score  status
+data-hall-mep-routing  0.000  ok (4669 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+artifacts/: 0 of 29 dev tasks usable, 1 empty, 28 missing
+  REFUSED  no dev task in artifacts/ has usable artifacts (see each task's reasons)
+  warning  28 of 29 dev tasks have no folder and count 0: fire-test-validation-memo, data-hall-mep-routing-offset, eor-review-corrections, foundation-strategy, landscape-sheet-revision and 23 more
+  empty    data-hall-mep-routing  (0 file(s), 1.9 MiB)
+           refused: nothing this task's grader reads: no file under files/ (its grader does not read final_message.md)
+  missing  fire-test-validation-memo
+  missing  data-hall-mep-routing-offset
+  missing  eor-review-corrections
+  missing  foundation-strategy
+  missing  landscape-sheet-revision
+  missing  data-center-site-model
+  missing  engineers-estimate-check
+  missing  footing-settlement-verification
+  missing  solar-supplemental-review
+  missing  solar-witness-test-package
+  missing  frame-extension-method
+  missing  fire-solve-convergence
+  missing  les-mesh-resolution
+  missing  mv-conveyance-study
+  missing  data-hall-device-takeoff
+  missing  division-26-specifications
+  missing  heat-rejection-life-cycle-cost
+  missing  cooling-water-flush-plan
+  missing  wind-diaphragm-shear
+  missing  seismic-diaphragm-shear
+  missing  roof-deck-design
+  missing  fill-compaction-acceptance
+  missing  shoring-design-verification
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
+the server would refuse these artifacts (the REFUSED lines above)
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=1
