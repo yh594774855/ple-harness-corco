@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 89 files:   0%|          | 0/89 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/Dockerfile
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/00_admin/Attachment_J-3_Wage_Determination_CA20260022_Mod2.txt
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/00_admin/superseded/RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0001_SUPERSEDED.pdf
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/00_admin/RFI_Log_FA4610-26-R-0031.xlsx
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/00_admin/RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.pdf
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/extract_world.py
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/00_admin/Transmittal_T-0117-09.pdf
+Rate limited. Waiting 98.0s before retry [Retry 1/5].
+Fetching 89 files:   1%|          | 1/89 [00:01<01:37,  1.11s/it]Fetching 89 files:   2%|▏         | 2/89 [00:01<01:24,  1.03it/s]Fetching 89 files:   3%|▎         | 3/89 [00:02<01:11,  1.21it/s]Fetching 89 files:   4%|▍         | 4/89 [00:03<01:10,  1.20it/s]Fetching 89 files:   6%|▌         | 5/89 [00:04<01:10,  1.20it/s]Fetching 89 files:   7%|▋         | 6/89 [00:05<01:06,  1.24it/s]Fetching 89 files:   8%|▊         | 7/89 [00:05<01:02,  1.31it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/mv-conveyance-study/environment/filesystem/final_batch4__electrical_task12_conveyance_study__blind/10_criteria/federal/eCFR_29CFR1926_SubpartP.xml
+Rate limited. Waiting 92.0s before retry [Retry 1/5].
+Fetching 89 files:   9%|▉         | 8/89 [01:38<40:24, 29.93s/it]Fetching 89 files:  10%|█         | 9/89 [01:38<27:29, 20.62s/it]Fetching 89 files:  15%|█▍        | 13/89 [01:38<09:23,  7.42s/it]Fetching 89 files:  21%|██▏       | 19/89 [01:39<03:43,  3.19s/it]Fetching 89 files:  24%|██▎       | 21/89 [01:39<02:51,  2.51s/it]Fetching 89 files:  27%|██▋       | 24/89 [01:39<01:52,  1.73s/it]Fetching 89 files:  33%|███▎      | 29/89 [01:39<01:00,  1.00s/it]Fetching 89 files:  38%|███▊      | 34/89 [01:39<00:34,  1.59it/s]Fetching 89 files:  44%|████▍     | 39/89 [01:39<00:20,  2.41it/s]Fetching 89 files:  52%|█████▏    | 46/89 [01:39<00:10,  4.01it/s]Fetching 89 files:  57%|█████▋    | 51/89 [01:39<00:06,  5.47it/s]Fetching 89 files:  63%|██████▎   | 56/89 [01:40<00:04,  7.43it/s]Fetching 89 files:  71%|███████   | 63/89 [01:40<00:02, 11.10it/s]Fetching 89 files:  80%|███████▉  | 71/89 [01:40<00:01, 16.26it/s]Fetching 89 files:  87%|████████▋ | 77/89 [01:40<00:00, 20.13it/s]Fetching 89 files:  93%|█████████▎| 83/89 [01:40<00:00, 24.44it/s]Fetching 89 files: 100%|██████████| 89/89 [01:40<00:00,  1.13s/it]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                 score  status
+mv-conveyance-study  0.085  ok (4023 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.085 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
