@@ -1,0 +1,22 @@
+Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b1e6760734a9e6f6 from /home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2026-12-31 05:21:07.492868+00:00
+Skipping image OS validation for hb__3f6c9151d60f99eba40d5655de29c954: docker inspect returned 1
+Running healthcheck: bash -c 'mkdir -p /tests && chmod 700 /tests; if [ ! -e /tmp/.apps_started ]; then touch /tmp/.apps_started; nohup /app/tools/start.sh confirm-the-phase-3-engineer-s-estimate-ahead-of-the-bond-conversation-f38f3a26 >/tmp/apps_start.log 2>&1 </dev/null & fi; python3 -c "import sys, urllib.request as u, urllib.error as e
+r = u.Request(\"http://127.0.0.1:8000/mcp/\", data=b\"{}\", method=\"POST\", headers={\"Content-Type\": \"application/json\", \"Accept\": \"application/json, text/event-stream\"})
+code = None
+try:
+    code = u.urlopen(r, timeout=5).status
+except e.HTTPError as x:
+    code = x.code
+except Exception:
+    code = None
+sys.exit(0 if code not in (None, 404) else 1)"'
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck passed
+Collecting main service artifacts
+Skipping image OS validation for hb__698005332a885198f80d26af7d1a1522: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
