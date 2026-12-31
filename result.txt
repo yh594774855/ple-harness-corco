@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 71 files:   0%|          | 0/71 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/extract_world.py
+Rate limited. Waiting 88.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/criteria/takeoff_criteria_manual.md
+Rate limited. Waiting 88.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/README.md
+Rate limited. Waiting 88.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/addenda/ADD-02_addendum_two.md
+Rate limited. Waiting 88.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/Dockerfile
+Rate limited. Waiting 88.0s before retry [Retry 1/5].
+Fetching 71 files:   1%|▏         | 1/71 [00:00<00:49,  1.42it/s]Fetching 71 files:   6%|▌         | 4/71 [00:01<00:17,  3.82it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/drawings/E-002_device_and_mounting_schedule.md
+Rate limited. Waiting 87.0s before retry [Retry 1/5].
+Fetching 71 files:  10%|▉         | 7/71 [00:01<00:13,  4.77it/s]Fetching 71 files:  11%|█▏        | 8/71 [00:01<00:12,  5.06it/s]Fetching 71 files:  13%|█▎        | 9/71 [00:02<00:15,  3.94it/s]Fetching 71 files:  15%|█▌        | 11/71 [00:02<00:16,  3.56it/s]Fetching 71 files:  17%|█▋        | 12/71 [00:03<00:20,  2.94it/s]Fetching 71 files:  20%|█▉        | 14/71 [00:03<00:17,  3.34it/s]Fetching 71 files:  21%|██        | 15/71 [00:04<00:14,  3.77it/s]Fetching 71 files:  23%|██▎       | 16/71 [00:04<00:16,  3.37it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/drawings/T-002_codes_general_notes.md
+Rate limited. Waiting 83.0s before retry [Retry 1/5].
+Fetching 71 files:  24%|██▍       | 17/71 [00:04<00:14,  3.82it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-device-takeoff/environment/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/.keep
+Rate limited. Waiting 83.0s before retry [Retry 1/5].
+Fetching 71 files:  25%|██▌       | 18/71 [01:27<19:34, 22.16s/it]Fetching 71 files:  28%|██▊       | 20/71 [01:27<10:45, 12.66s/it]Fetching 71 files:  31%|███       | 22/71 [01:27<06:25,  7.86s/it]Fetching 71 files:  34%|███▍      | 24/71 [01:28<04:00,  5.11s/it]Fetching 71 files:  37%|███▋      | 26/71 [01:28<02:33,  3.42s/it]Fetching 71 files:  41%|████      | 29/71 [01:28<01:24,  2.00s/it]Fetching 71 files:  46%|████▋     | 33/71 [01:28<00:43,  1.13s/it]Fetching 71 files:  51%|█████     | 36/71 [01:28<00:27,  1.26it/s]Fetching 71 files:  54%|█████▎    | 38/71 [01:28<00:20,  1.61it/s]Fetching 71 files:  61%|██████    | 43/71 [01:28<00:09,  2.84it/s]Fetching 71 files:  66%|██████▌   | 47/71 [01:29<00:05,  4.15it/s]Fetching 71 files:  73%|███████▎  | 52/71 [01:29<00:02,  6.36it/s]Fetching 71 files:  82%|████████▏ | 58/71 [01:29<00:01,  9.77it/s]Fetching 71 files:  90%|█████████ | 64/71 [01:29<00:00, 13.93it/s]Fetching 71 files:  99%|█████████▊| 70/71 [01:29<00:00, 18.35it/s]Fetching 71 files: 100%|██████████| 71/71 [01:29<00:00,  1.26s/it]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                      score  status
+data-hall-device-takeoff  0.000  ok (1141 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
