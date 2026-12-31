@@ -1,0 +1,55 @@
+Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b1e6760734a9e6f6 from /home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2026-12-31 05:44:28.611858+00:00
+Skipping image OS validation for hb__9a7e889719884f600d786c3e3e69dd49: docker inspect returned 1
+Running healthcheck: bash -c 'mkdir -p /tests && chmod 700 /tests; if [ ! -e /tmp/.apps_started ]; then touch /tmp/.apps_started; nohup /app/tools/start.sh ee-w014-halbray-backfeed-reply-57e00138 >/tmp/apps_start.log 2>&1 </dev/null & fi; grep -qxF -- "Startup complete!" /tmp/apps_start.log && python3 -c "import sys, urllib.request as u, urllib.error as e
+r = u.Request(\"http://127.0.0.1:8000/mcp/\", data=b\"{}\", method=\"POST\", headers={\"Content-Type\": \"application/json\", \"Accept\": \"application/json, text/event-stream\"})
+code = None
+try:
+    code = u.urlopen(r, timeout=5).status
+except e.HTTPError as x:
+    code = x.code
+except Exception:
+    code = None
+sys.exit(0 if code not in (None, 404) else 1)"'
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck failed (rc=1, in_start_period=True)
+Healthcheck passed
+Collecting main service artifacts
+Running collect hook in service 'main': 'L=/app/output/.helpers_cache/db_diff.log; mkdir -p /app/output/.helpers_cache && rm -f -- /app/output/.helpers_cache/db_diff.txt && if [ -d /app/_db_diff_baseline ] && [ ! -e /app/_db_diff_baseline.failed ]; then bash /app/tools/snapshot.sh > "$L" 2>&1 && TASK_SLUG=\'ee-w014-halbray-backfeed-reply-57e00138\' OUTPUT_PATH=\'/app/output/.helpers_cache/db_diff.txt\' MAX_PROMPT_CHARS=899484 DIFF_ALL_TYPES=1 python /app/tools/helpers/db_diff.py >> "$L" 2>&1 || echo "the snapshot or db_diff.py exited $?" >> "$L"; else echo "no db_diff baseline: start.sh did not take one" > "$L"; fi'
+Collect hook in service 'main' completed
+Skipping image OS validation for hb__c2cb02e827a7bc9eec2871f8e7ec066a: docker inspect returned 1
+The verifier.env contains an API key (often the case for LLM-based verifiers). You will incur costs associated with the API calls.
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/artifacts/filesystem/Standards/Tariff_Excerpt_S12_Interconnection.pdf: 'utf-8' codec can't decode byte 0x9c in position 9459: invalid start byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/artifacts/filesystem/Standards/ERP-9_Engineering_Referral_Procedure.pdf: 'utf-8' codec can't decode byte 0xda in position 15255: invalid continuation byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/artifacts/filesystem/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf: 'utf-8' codec can't decode byte 0xda in position 12088: invalid continuation byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/artifacts/filesystem/Standards/TCS-02_Telemetry_Comms_Standard.pdf: 'utf-8' codec can't decode byte 0x9c in position 10103: invalid start byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/verifier/submission/Standards/Tariff_Excerpt_S12_Interconnection.pdf: 'utf-8' codec can't decode byte 0x9c in position 9459: invalid start byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/verifier/submission/Standards/ERP-9_Engineering_Referral_Procedure.pdf: 'utf-8' codec can't decode byte 0xda in position 15255: invalid continuation byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/verifier/submission/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf: 'utf-8' codec can't decode byte 0xda in position 12088: invalid continuation byte
+Skipping unscrubbable trial output /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/backfeed-energization-reply__KYUdxu4/verifier/submission/Standards/TCS-02_Telemetry_Comms_Standard.pdf: 'utf-8' codec can't decode byte 0x9c in position 10103: invalid start byte
