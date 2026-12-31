@@ -1,0 +1,11 @@
+Both reported defects are fixed and verified in the deliverable; one additional instance of the same date class was found and fixed proactively.
+
+**Defect 1 — date formats:** Every date in the memo is now ISO 8601 (`YYYY-MM-DD`), e.g. the Rennert transmittal reads `2025-10-09 11:42`, the mesh chronology reads "meshed the morning of `2025-10-09` … before the 16:12 revD transmittal", the header reads `2025-10-10`, and Appendix B (already ISO) is unchanged. 44 occurrences across 11 patterns were converted; the mapping was verified against the `.eml` `Date:` headers (Rennert 2025-10-09 11:42, revD transmittal 2025-10-09 16:12), confirming October 9, 2025 throughout — the chronology the assembly-identity and checklist-item-7 dispositions rest on is now unambiguous. A leftover partial date the reviewer did not flag ("before the 11/07 review" in Section 12) was also converted to `2025-11-07`. The only slash-separated numerals remaining are non-dates (`50/205/50` cross-section, `118/163 min split`).
+
+**Defect 2 — dead cross-reference:** The `u_val` row of the rollup table now points to "Section 12 (u_val-defaults assumption)" instead of the nonexistent §12.4; Section 12 is an assumption list and the pointer resolves correctly.
+
+**Re-verification:** Regenerated `/app/files/output/CFDME-2025-041_E119_validation_memo.docx`, converted to PDF (12 pages), confirmed zero `MM/DD/YYYY` remnants, confirmed the corrected reference and all ISO dates render, and confirmed no other content changed (all headline numbers, tables, sections and citations are intact).
+
+The reviewer's other findings stand unchanged: the companion simulation does **not** validate (S = 131 min vs D = 118 min; E = +12.94 min > 10 % D = 11.8 min and > u_val = ±9 min); the assembly in the run is the certified revC assembly; Bianca's 129 min is not admissible; the Section 7 stub number stands but no "validated" language is permitted; item 6 is the only checklist item the memo supports closing; no rework has been started; the wildfire claim remains unsupported.
+
+Deliverable: `/app/files/output/CFDME-2025-041_E119_validation_memo.docx`
