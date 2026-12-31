@@ -1,0 +1,32 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 127 files:   0%|          | 0/127 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/CC-PW_Ph2_Acceptance_032025.pdf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/DSR_Ph2_Comment_Response_Matrix.xlsx
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/DSR_Ph2_County_Inspection_Reports.pdf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/Dockerfile
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/CC-PW_Ph2_Comments_1st_2nd.pdf
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/landscape-sheet-revision/environment/filesystem/Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+Fetching 127 files:   1%|          | 1/127 [01:56<4:04:07, 116.25s/it]Fetching 127 files:   5%|▍         | 6/127 [01:56<28:49, 14.30s/it]   Fetching 127 files:   9%|▊         | 11/127 [01:56<12:18,  6.36s/it]Fetching 127 files:  12%|█▏        | 15/127 [01:56<07:16,  3.90s/it]Fetching 127 files:  15%|█▍        | 19/127 [01:56<04:32,  2.52s/it]Fetching 127 files:  19%|█▉        | 24/127 [01:56<02:39,  1.55s/it]Fetching 127 files:  22%|██▏       | 28/127 [01:57<01:47,  1.08s/it]Fetching 127 files:  25%|██▌       | 32/127 [01:57<01:12,  1.31it/s]Fetching 127 files:  32%|███▏      | 41/127 [01:57<00:33,  2.57it/s]Fetching 127 files:  39%|███▉      | 50/127 [01:57<00:17,  4.29it/s]Fetching 127 files:  47%|████▋     | 60/127 [01:57<00:09,  6.91it/s]Fetching 127 files:  54%|█████▍    | 69/127 [01:57<00:05, 10.03it/s]Fetching 127 files:  62%|██████▏   | 79/127 [01:57<00:03, 14.56it/s]Fetching 127 files:  69%|██████▉   | 88/127 [01:57<00:02, 19.26it/s]Fetching 127 files:  77%|███████▋  | 98/127 [01:57<00:01, 25.91it/s]Fetching 127 files:  84%|████████▍ | 107/127 [01:58<00:00, 32.66it/s]Fetching 127 files:  91%|█████████▏| 116/127 [01:58<00:00, 40.25it/s]Fetching 127 files:  98%|█████████▊| 125/127 [01:58<00:00, 47.13it/s]Fetching 127 files: 100%|██████████| 127/127 [01:58<00:00,  1.07it/s]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+building landscape-sheet-revision's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                      score  status
+landscape-sheet-revision  0.883  ok (474 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.883 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
