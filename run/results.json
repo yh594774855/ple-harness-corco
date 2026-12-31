@@ -1,0 +1,34 @@
+{
+  "submission": "ple-harness-corco",
+  "model": "google-cloud/gemini-3.8-flash",
+  "score": 0.045669,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "claude-opus-5-5",
+  "date": "2026-12-31T04:13:02Z",
+  "submission_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "division-26-specifications",
+      "score": 0.045669,
+      "reward": 0.045669,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1005,
+      "trial": "attempt1/jobs/dev/division-26-specifications__wgNbJNk",
+      "tokens": {
+        "input": 7264040,
+        "cache": 6571008,
+        "output": 144561
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

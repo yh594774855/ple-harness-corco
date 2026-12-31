@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 151 files:   0%|          | 0/151 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/01_owner/IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.pdf
+Rate limited. Waiting 126.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/extract_world.py
+Rate limited. Waiting 126.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/Transmittal_Log_Building_4410.xlsx
+Rate limited. Waiting 126.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/01_owner/OPR_Building_4410_RevB.docx
+Rate limited. Waiting 126.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/SOW_W912XX-27-C-0418_AE_Scope_of_Work_Electrical.docx
+Rate limited. Waiting 126.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/65pct_Design_Review_Comments_Electrical.xlsx
+Rate limited. Waiting 125.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/Dockerfile
+Rate limited. Waiting 125.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/division-26-specifications/environment/filesystem/final_batch4__electrical_task8_electrical_specs__blind/00_contract/DD-03_Design_Directive_Service_Transformer.docx
+Rate limited. Waiting 125.0s before retry [Retry 1/5].
+Fetching 151 files:   1%|          | 1/151 [02:05<5:12:51, 125.14s/it]Fetching 151 files:   3%|▎         | 5/151 [02:05<45:26, 18.68s/it]   Fetching 151 files:   5%|▌         | 8/151 [02:05<23:19,  9.78s/it]Fetching 151 files:   7%|▋         | 11/151 [02:05<13:37,  5.84s/it]Fetching 151 files:  11%|█         | 16/151 [02:05<06:42,  2.98s/it]Fetching 151 files:  15%|█▌        | 23/151 [02:05<03:13,  1.51s/it]Fetching 151 files:  19%|█▉        | 29/151 [02:05<01:55,  1.05it/s]Fetching 151 files:  23%|██▎       | 34/151 [02:06<01:17,  1.51it/s]Fetching 151 files:  28%|██▊       | 43/151 [02:06<00:40,  2.67it/s]Fetching 151 files:  39%|███▉      | 59/151 [02:06<00:16,  5.57it/s]Fetching 151 files:  50%|████▉     | 75/151 [02:06<00:07,  9.52it/s]Fetching 151 files:  59%|█████▉    | 89/151 [02:06<00:04, 14.13it/s]Fetching 151 files:  70%|██████▉   | 105/151 [02:06<00:02, 21.09it/s]Fetching 151 files:  79%|███████▉  | 120/151 [02:06<00:01, 29.34it/s]Fetching 151 files:  91%|█████████▏| 138/151 [02:06<00:00, 41.88it/s]Fetching 151 files: 100%|██████████| 151/151 [02:06<00:00,  1.19it/s]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                        score  status
+division-26-specifications  0.046  ok (1005 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.046 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
