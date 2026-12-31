@@ -1,0 +1,136 @@
+{
+    "id": "26426b34-3ab5-4a51-bac3-6db0c8a37f60",
+    "task_name": "ple/seismic-diaphragm-shear",
+    "trial_name": "seismic-diaphragm-shear__nA6pHLB",
+    "trial_uri": "file:///home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/seismic-diaphragm-shear__nA6pHLB",
+    "task_id": {
+        "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/tasks/seismic-diaphragm-shear"
+    },
+    "source": null,
+    "task_checksum": "33e5dc6aa3fba9eed5b6492e733af56e727bf5583e748b5eac992c4c07bfeb49",
+    "config": {
+        "task": {
+            "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/tasks/seismic-diaphragm-shear",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "seismic-diaphragm-shear__nA6pHLB",
+        "trials_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": null,
+            "import_path": "kit.harbor_agent:ServeAgent",
+            "model_name": "google-cloud/gemini-3.8-flash",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "harness": "ple-harness-corco",
+                "image": "plebench-serve:a60f1fe24b46ac13",
+                "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                "allow": [],
+                "exceptions": [
+                    "168-107-69-133.sslip.io:443"
+                ],
+                "run": "8b03cd3ca89f",
+                "deliverables": {
+                    "seismic-diaphragm-shear": [
+                        "/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip"
+                    ]
+                },
+                "env_file": "/home/runner/.cache/plebench/.kit/private_env/2682-64fcccbf3dab/serve.env"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": null,
+            "import_path": "kit.harbor_docker:KitDockerEnvironment",
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [
+                "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/task-limits.yaml"
+            ],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "eda0bfbf-c73e-4f1b-9532-65f6217942f0"
+    },
+    "agent_info": {
+        "name": "plebench-serve",
+        "version": "ple-harness-corco (plebench-serve:a60f1fe24b46ac13)",
+        "model_info": {
+            "name": "gemini-3.8-flash",
+            "provider": "google-cloud"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 6029283,
+        "n_cache_tokens": 5520000,
+        "n_output_tokens": 98860,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": {
+            "serve_status": "completed",
+            "serve_requests": 106,
+            "serve_models": [
+                "gemini-3.8-flash"
+            ]
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.16974789915966387
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-31T04:14:52.840932Z",
+    "finished_at": "2026-12-31T04:29:50.364014Z",
+    "environment_setup": {
+        "started_at": "2026-12-31T04:14:52.886431Z",
+        "finished_at": "2026-12-31T04:15:55.067237Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-31T04:15:55.067298Z",
+        "finished_at": "2026-12-31T04:15:57.151054Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-31T04:15:57.151208Z",
+        "finished_at": "2026-12-31T04:29:12.959953Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-31T04:29:25.606692Z",
+        "finished_at": "2026-12-31T04:29:50.364001Z"
+    },
+    "step_results": null
+}
