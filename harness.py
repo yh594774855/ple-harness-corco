@@ -1781,6 +1781,9 @@ class Agent:
       )
       return bool(cuts)
     text = visible(notes.text)
+    if not text and getattr(notes, "reasoning", "") and len(str(notes.reasoning)) > 400:
+      # some open models answer a tool-less call entirely in their reasoning channel
+      text = str(notes.reasoning)[-12000:]
     if not text:
       await self.session.log(
           "context: the notes came back empty, so the turns are kept"
