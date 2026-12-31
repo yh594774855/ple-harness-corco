@@ -1,0 +1,15 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 73 files:   0%|          | 0/73 [00:00<?, ?it/s]Fetching 73 files:   1%|▏         | 1/73 [00:00<00:10,  6.90it/s]Fetching 73 files:   7%|▋         | 5/73 [00:00<00:03, 22.03it/s]Fetching 73 files:  11%|█         | 8/73 [00:00<00:04, 14.73it/s]Fetching 73 files:  14%|█▎        | 10/73 [00:00<00:04, 13.69it/s]Fetching 73 files:  16%|█▋        | 12/73 [00:00<00:04, 13.60it/s]Fetching 73 files:  23%|██▎       | 17/73 [00:00<00:02, 21.71it/s]Fetching 73 files:  29%|██▉       | 21/73 [00:01<00:02, 25.25it/s]Fetching 73 files:  36%|███▌      | 26/73 [00:01<00:01, 30.83it/s]Fetching 73 files:  41%|████      | 30/73 [00:01<00:01, 27.92it/s]Fetching 73 files:  47%|████▋     | 34/73 [00:01<00:01, 27.23it/s]Fetching 73 files:  52%|█████▏    | 38/73 [00:01<00:01, 28.64it/s]Fetching 73 files:  58%|█████▊    | 42/73 [00:02<00:01, 17.21it/s]Fetching 73 files:  62%|██████▏   | 45/73 [00:02<00:01, 16.56it/s]Fetching 73 files:  67%|██████▋   | 49/73 [00:02<00:01, 19.49it/s]Fetching 73 files:  74%|███████▍  | 54/73 [00:02<00:00, 23.95it/s]Fetching 73 files:  82%|████████▏ | 60/73 [00:02<00:00, 28.00it/s]Fetching 73 files:  92%|█████████▏| 67/73 [00:02<00:00, 32.60it/s]Fetching 73 files: 100%|██████████| 73/73 [00:03<00:00, 26.94it/s]Fetching 73 files: 100%|██████████| 73/73 [00:03<00:00, 23.16it/s]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                 score  status
+foundation-strategy  0.159  ok (2615 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.159 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
