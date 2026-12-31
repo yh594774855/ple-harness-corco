@@ -1,0 +1,17 @@
+Fixed. The reviewer's single defect (recordation-date sourcing) is corrected in both files, and the two "not blocking" observations were re-verified and left as-is (PDF header/footer adds application numbers and auto page numbering; nothing else was wrong, and the reviewer's other checks all passed independently).
+
+**What was wrong:** the memo cited the County's 12/30/2024 extension response and the approved TM exhibit as sources for the 12/23/2024 recording and "Book 175, Page 60." Neither document contains a date or book/page reference (the extension response only says the first map "has been presented and recorded of record" and refers the applicant to the Recorder's index).
+
+**What the memo now cites (verified against the underlying instruments in the corpus):**
+- Recorded First Final Map, Desert Sage Ranch Phases 1 & 2 — **Map No. NFM-24-0118, Book 175 of Plats, Page 60, Instrument No. 20241223-0004421** (`DSR_Ph1-2_FinalMap_recorded_12232024.pdf`; owner's certificate and notary dated 12/23/2024; "IN BOOK 175 OF PLATS, AT PAGE 60, AS INSTRUMENT NO. 20241223-0004421"; "MAP FILE NO.: NFM-24-0118").
+- CC&R Declaration recorded concurrently — **Instrument No. 20241223-0004422, Book 175, Page 61, recorded 12/23/2024** (`DSR_CCRs_CommonArea_Exhibit.pdf`, Recitals ¶C: First Final Map = Map No. NFM-24-0118, Book 175, Page 60).
+- The 12/30/2024 extension response is now expressly identified as *not* the source of the date, and the 12/23/2026 successive-map deadline (two years after the 12/23/2024 recordation) remains hedged as computed pending written confirmation (tracker Outstanding Item 1) — unchanged.
+- Enclosures list now includes both recorded instruments.
+
+Edits applied to §3.4, §6 and the enclosure block; DOCX rebuilt and PDF regenerated (6 pages, letter). Grep confirms no remaining occurrence of "TM exhibit"/"tabulation record"/"extension letter" as a sourcing claim for the recording date; DOCX opens cleanly (5 tables, metadata intact).
+
+**Deliverables (unchanged location, both open and consistent):**
+- `/app/files/output/DSR_Ph3_L-4_StreetTree_Revision_Memo_2026-10-31.docx`
+- `/app/files/output/DSR_Ph3_L-4_StreetTree_Revision_Memo_2026-10-31.pdf`
+
+**Bottom line of the memo (unchanged):** Do not commit to the 11/30/2026 resubmittal on the L-4 street tree revision as framed (clerical redline). Required before any commitment: (1) written Comprehensive Planning determination under TM-22-500041 Condition 14 / Advisory A-3 on whether the 58→208 tree revision (4,160 lf ÷ 20 lf = 208; shortfall 150; binding comment L-4; +0.92 ac‑ft/yr to ≈ 4.21 ac‑ft/yr) is a "significant change" needing Enterprise TAB + Planning Commission design review — the 11/18/2026 TAB's 21‑day cutoff (10/28/2026) has passed, so the earliest hearing is 12/16/2026 (submit by 11/25/2026); and (2) if staff‑level, Bea Cortland's revised, sealed L‑1/L‑2 set plus reissued irrigation worksheet by 11/22/2026 with QC clear. Even then, 11/30/2026 is only a resubmittal date — second‑round review (≈ 20 business days → ≈ 12/28/2026) defeats the 12/18/2026 recordation target, and the NRS 278.360 second‑map presentation deadline (12/23/2026) must be actively managed in writing. If design review is required, the honest answer for both dates is no.

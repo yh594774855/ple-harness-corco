@@ -1,0 +1,16 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 127 files:   0%|          | 0/127 [00:00<?, ?it/s]Fetching 127 files:   3%|▎         | 4/127 [00:00<00:03, 32.55it/s]Fetching 127 files:  12%|█▏        | 15/127 [00:00<00:01, 70.41it/s]Fetching 127 files:  24%|██▎       | 30/127 [00:00<00:00, 97.01it/s]Fetching 127 files:  35%|███▌      | 45/127 [00:00<00:00, 111.52it/s]Fetching 127 files:  46%|████▋     | 59/127 [00:00<00:00, 120.58it/s]Fetching 127 files:  57%|█████▋    | 72/127 [00:00<00:00, 120.48it/s]Fetching 127 files:  67%|██████▋   | 85/127 [00:00<00:00, 120.99it/s]Fetching 127 files:  79%|███████▊  | 100/127 [00:00<00:00, 124.77it/s]Fetching 127 files:  91%|█████████ | 115/127 [00:01<00:00, 127.97it/s]Fetching 127 files: 100%|██████████| 127/127 [00:01<00:00, 99.91it/s] 
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/inkling/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+building landscape-sheet-revision's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                      score  status
+landscape-sheet-revision  1.000  ok (2477 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 1.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
