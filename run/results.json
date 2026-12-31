@@ -1,0 +1,34 @@
+{
+  "submission": "ple-harness-corco",
+  "model": "google-cloud/gemini-3.8-flash",
+  "score": 0.779221,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "claude-opus-5-5",
+  "date": "2026-12-31T05:08:30Z",
+  "submission_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "solar-supplemental-review",
+      "score": 0.779221,
+      "reward": 0.779221,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 259,
+      "trial": "attempt1/jobs/dev/solar-supplemental-review__ikDJp4M",
+      "tokens": {
+        "input": 1066481,
+        "cache": 892032,
+        "output": 20619
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
