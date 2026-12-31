@@ -1,0 +1,101 @@
+# Runs the official PLE kit / dev-set evaluator on GitHub-hosted runners.
+# The model endpoint (a private OpenAI-compatible proxy) and HF token come from repository secrets.
+name: dev-run
+# Triggered by pushing the harness commit to a branch named ci/<mode>/<profile>/<tag>/<tasks>
+# (mode: check|run; tasks: comma-separated dev task ids or "all").
+on:
+  push:
+    branches: ["ci/**"]
+permissions:
+  contents: write
+env:
+  PLE_COMMIT: 40357c967e22240509792623c54ffd4a61e044d3
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      tasks: ${{ steps.t.outputs.tasks }}
+      mode: ${{ steps.t.outputs.mode }}
+      profile: ${{ steps.t.outputs.profile }}
+      tag: ${{ steps.t.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: google-research/ple, ref: "${{ env.PLE_COMMIT }}", path: ple}
+      - id: t
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, re
+          _, mode, profile, tag, want = "${{ github.ref_name }}".split("/", 4)
+          print(f"mode={mode}"); print(f"profile={profile}"); print(f"tag={tag}")
+          ids = re.findall(r"^- id: (\S+)", open("ple/eval/dev_set.yaml").read(), re.M)
+          if mode == "check": ids = ["kit-check"]
+          elif want != "all": ids = [t.strip() for t in want.split(",") if t.strip()]
+          print("tasks=" + json.dumps(ids))
+          PY
+  task:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        task: ${{ fromJson(needs.plan.outputs.tasks) }}
+    steps:
+      - name: Free disk, move Docker to /mnt
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo systemctl stop docker
+          echo '{"data-root":"/mnt/docker"}' | sudo tee /etc/docker/daemon.json
+          sudo mkdir -p /mnt/docker && sudo systemctl start docker
+          df -h / /mnt; docker info --format '{{.NCPU}} cpu {{.MemTotal}} mem {{.DockerRootDir}}'
+      - uses: actions/checkout@v4
+        with: {path: entry, fetch-depth: 0}
+      - uses: actions/checkout@v4
+        with: {repository: google-research/ple, ref: "${{ env.PLE_COMMIT }}", path: ple}
+      - uses: astral-sh/setup-uv@v6
+      - name: Tools
+        run: |
+          uv tool install harbor==0.20.0 --with websockets
+          cd ple && uv sync -q || true
+      - name: Env file
+        env:
+          PROXY_BASE: ${{ secrets.PROXY_BASE }}
+          MODEL_PROXY_KEY: ${{ secrets.MODEL_PROXY_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          umask 077
+          { echo "MODEL_PROXY_URL=${PROXY_BASE}/${{ needs.plan.outputs.profile }}"; echo "MODEL_PROXY_KEY=${MODEL_PROXY_KEY}"; echo "HF_TOKEN=${HF_TOKEN}"; } > "$RUNNER_TEMP/local.env"
+      - name: kit check
+        if: needs.plan.outputs.mode == 'check'
+        run: |
+          cd ple
+          mkdir -p ../out
+          git -C ../entry status --short | head
+          set +e
+          uv run python -m kit check ../entry --cancel-test --env-file "$RUNNER_TEMP/local.env" 2>&1 | tee ../out/result.txt
+          uv run python -m kit artifacts ../entry 2>&1 | tee -a ../out/result.txt
+          for d in ~/.cache/plebench/*/; do mkdir -p ../out/logs; cp "$d"/*.log "$d"/check.json ../out/logs/ 2>/dev/null; done
+          grep -l -r "plk-" ../out && rm -rf ../out/logs || true
+      - name: eval/run.py
+        if: needs.plan.outputs.mode == 'run'
+        run: |
+          cd ple
+          mkdir -p ../out
+          set +e
+          uv run python eval/run.py ../entry --tasks "${{ matrix.task }}" --trials 1 --no-export \
+            --env-file "$RUNNER_TEMP/local.env" --out "../out/run" 2>&1 | tee ../out/result.txt
+          echo "exit=${PIPESTATUS[0]}" >> ../out/result.txt
+          # keep the run small: drop task copies and large files
+          rm -rf ../out/run/tasks
+          find ../out/run -size +40M -delete
+          grep -rl "plk-" ../out | xargs -r rm -f
+      - name: Push results to a branch
+        if: always()
+        run: |
+          mkdir -p out && cd out
+          [ -n "$(ls -A)" ] || echo none > none.txt
+          git init -q && git checkout -q -b "res/${{ needs.plan.outputs.tag }}/${{ needs.plan.outputs.profile }}/${{ matrix.task }}"
+          git config user.name "ple-bot"; git config user.email "ple-bot@users.noreply.github.com"
+          git add -A && git commit -qm "results ${{ needs.plan.outputs.tag }} ${{ needs.plan.outputs.profile }} ${{ matrix.task }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD

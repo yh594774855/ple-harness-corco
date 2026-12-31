@@ -1,0 +1,10 @@
+# PLE harness by corco: plan -> work -> deliverable gate -> independent verifier -> fix.
+name: ple-harness-corco
+model_api: google-cloud/gemini-3.8-flash
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  TIME_BUDGET_SEC: "7200"
+  COMPACT_AT_TOKENS: "120000"
