@@ -1,0 +1,16 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 127 files:   0%|          | 0/127 [00:00<?, ?it/s]Fetching 127 files:   1%|          | 1/127 [00:00<00:22,  5.52it/s]Fetching 127 files:   5%|▍         | 6/127 [00:00<00:04, 24.80it/s]Fetching 127 files:   9%|▉         | 12/127 [00:00<00:03, 35.95it/s]Fetching 127 files:  13%|█▎        | 17/127 [00:00<00:02, 37.24it/s]Fetching 127 files:  17%|█▋        | 22/127 [00:00<00:02, 40.94it/s]Fetching 127 files:  22%|██▏       | 28/127 [00:00<00:02, 45.08it/s]Fetching 127 files:  26%|██▌       | 33/127 [00:00<00:02, 42.94it/s]Fetching 127 files:  30%|██▉       | 38/127 [00:00<00:02, 43.67it/s]Fetching 127 files:  35%|███▍      | 44/127 [00:01<00:01, 46.60it/s]Fetching 127 files:  39%|███▊      | 49/127 [00:01<00:01, 45.83it/s]Fetching 127 files:  43%|████▎     | 54/127 [00:01<00:01, 44.41it/s]Fetching 127 files:  47%|████▋     | 60/127 [00:01<00:01, 47.70it/s]Fetching 127 files:  51%|█████     | 65/127 [00:01<00:01, 45.75it/s]Fetching 127 files:  55%|█████▌    | 70/127 [00:01<00:01, 45.33it/s]Fetching 127 files:  60%|█████▉    | 76/127 [00:01<00:01, 48.70it/s]Fetching 127 files:  64%|██████▍   | 81/127 [00:01<00:00, 46.05it/s]Fetching 127 files:  68%|██████▊   | 86/127 [00:02<00:00, 44.19it/s]Fetching 127 files:  72%|███████▏  | 92/127 [00:02<00:00, 48.32it/s]Fetching 127 files:  76%|███████▋  | 97/127 [00:02<00:00, 47.50it/s]Fetching 127 files:  80%|████████  | 102/127 [00:02<00:00, 42.57it/s]Fetching 127 files:  86%|████████▌ | 109/127 [00:02<00:00, 44.37it/s]Fetching 127 files:  91%|█████████ | 115/127 [00:02<00:00, 47.58it/s]Fetching 127 files:  94%|█████████▍| 120/127 [00:02<00:00, 44.01it/s]Fetching 127 files:  98%|█████████▊| 125/127 [00:02<00:00, 41.08it/s]Fetching 127 files: 100%|██████████| 127/127 [00:03<00:00, 38.56it/s]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+building landscape-sheet-revision's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                      score  status
+landscape-sheet-revision  0.857  ok (426 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.857 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
