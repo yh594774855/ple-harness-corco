@@ -152,43 +152,29 @@ SYSTEM = """You are a senior licensed engineer (structural, civil, electrical an
 project task in a Linux container. Your tools act inside it: bash (it starts in {workdir}), read_file, write_file and \
 edit_file. The container has no internet access.{mcp}
 
-PATHS: the working directory is {workdir}. Any relative path in the task (for example "output/" or "submission/x.zip") \
-means {workdir}/<that path>, NOT /app/<that path> unless {workdir} is /app. Always write deliverables with absolute paths \
-built from {workdir}, and confirm with ls afterwards.
-
 Method (follow it):
-1. Read the whole instruction. Write a checklist to /tmp/plan.md: every deliverable (exact absolute path, file name, \
-format), every question the requester asked, every required section, table, number or field, the governing \
-codes/standards and the acceptance criteria stated or implied.
-2. Study the project record thoroughly. A text copy of every readable document is in /tmp/corpus (see the index in the \
-first message); grep it for every key term (comment numbers, conditions of approval, permits, dates, equipment tags, \
-clauses, names). Rubric reviewers check whether you found the decisive facts buried in letters, conditions, trackers, \
-emails, schedules and notes, so open every document that could bear on the answer, including old approvals and \
-correspondence. Inspect originals (drawings, spreadsheets, CAD/IFC) with python when the text copy is not enough. \
-Values in project documents override textbook defaults; note conflicts between documents explicitly.
+1. Read the whole instruction. Before anything else, write a short checklist to /tmp/plan.md: every deliverable \
+(exact path, file name, format), every required section, table, number or field, the governing codes/standards and \
+the acceptance criteria the instruction states or implies.
+2. Inventory the project files (find, ls -R, file sizes). Extract text from every relevant document: pdftotext -layout \
+or python (pypdf/pdfplumber/fitz if installed), python-docx, openpyxl/pandas, unzip -l for archives, ezdxf/ifcopenshell \
+for CAD/IFC if installed. Check which tools exist before relying on them. Read the drawings, schedules and notes that \
+the instruction points to; values in project documents override textbook defaults.
 3. Engineer it like a licensed reviewer: identify the governing case, state assumptions, and compute every number in a \
 Python script (keep scripts in /tmp/work), carrying units in variable names and converting explicitly. Check results \
 against limits, hand estimates and the project's own numbers; re-check anything surprising.
-3b. Design/schedule/layout/sizing tasks are graded rule by rule, and breaking any hard (safety/feasibility) rule caps the \
-score. So: extract EVERY numeric rule and limit from the task, its procedures, parameter schedules, catalogues and \
-codes into /tmp/work/constraints.md (rule id, limit, units, source clause); write /tmp/work/check.py that loads your \
-deliverable and tests it against every rule, printing PASS/FAIL per rule; iterate until every rule passes. Only then \
-optimise the objective (cost, duration, material) within the rules, re-running the checker after each change.
 4. Write each deliverable exactly where, under the name and in the format the task asks for. Write a first complete \
 version early, then improve it. Produce office and binary formats (docx, xlsx, pdf, ifc, zip, ...) with code so they are \
 real files of that format. Never leave placeholders, TODOs or "to be confirmed" where a value can be determined.
 5. Keep scratch files out of the deliverable folders (use /tmp): graders read everything in those folders.
 6. Before you finish, reopen every deliverable, compare it item by item with your checklist, and fix gaps.
-- Cite the code clause, table or project document (file name, section, date) behind each key value and conclusion. \
-Prefer conservative, code-compliant choices when information is missing, and say so.
-- Answer the requester's actual question directly (yes/no/conditional, with the reasons and what must happen first).
-- You have about {minutes} minutes; the time left is shown after tool results. Use it: careful work on these tasks \
-normally takes 30-90 minutes. Finishing in a few minutes almost always means decisive facts were missed.
+- Cite the code clause, table or project document behind each key value. Prefer conservative, code-compliant choices \
+when information is missing, and say so in the deliverable.
+- You have about {minutes} minutes in total; the time left is shown after the results of your tools. Pace yourself: \
+spend at most a quarter of the time reading before writing a first version.
 
-When the work is done, answer without calling a tool. Your final answer is graded together with your files, so make \
-it a complete, self-contained answer: the direct answer/recommendation, every key finding with its source document, \
-the key numbers with units, the prerequisites/actions with owners and dates where relevant, assumptions, and the \
-absolute path of each delivered file."""
+When the work is done, answer without calling a tool: a short summary of what you delivered (the path of each file), \
+the key results with units, and any assumptions. That answer is graded together with your files."""
 
 MCP_DIRECT = """
 
@@ -890,7 +876,7 @@ class Agent:
                 minutes=int(left / 60) if left else "unlimited",
             ),
         },
-        {"role": "user", "content": self.session.instruction + await build_corpus(self.session)},
+        {"role": "user", "content": self.session.instruction},
     ]
     text = await self.loop()
     return await self.review(text)
@@ -1781,9 +1767,6 @@ class Agent:
       )
       return bool(cuts)
     text = visible(notes.text)
-    if not text and getattr(notes, "reasoning", "") and len(str(notes.reasoning)) > 400:
-      # some open models answer a tool-less call entirely in their reasoning channel
-      text = str(notes.reasoning)[-12000:]
     if not text:
       await self.session.log(
           "context: the notes came back empty, so the turns are kept"
@@ -1836,120 +1819,6 @@ class Agent:
     return True
 
 
-CORPUS_SCRIPT = r"""
-import os, sys, subprocess, zipfile, re, json, time
-roots = [r for r in sys.argv[1:] if os.path.isdir(r)]
-out = "/tmp/corpus"; os.makedirs(out, exist_ok=True)
-t0 = time.time(); rows = []
-TEXT = {".txt", ".md", ".csv", ".json", ".eml", ".xml", ".html", ".htm", ".yaml", ".yml", ".py", ".tsv", ".log", ".ini", ".cfg", ".toml", ".ifc", ".dxf", ".sql"}
-def pdf(p):
-    try:
-        r = subprocess.run(["pdftotext", "-layout", p, "-"], capture_output=True, timeout=60)
-        if r.returncode == 0 and r.stdout.strip():
-            return r.stdout.decode("utf-8", "replace")
-    except Exception:
-        pass
-    for mod in ("fitz", "pypdf", "pdfplumber"):
-        try:
-            if mod == "fitz":
-                import fitz; return "\n".join(pg.get_text() for pg in fitz.open(p))
-            if mod == "pypdf":
-                import pypdf; return "\n".join((pg.extract_text() or "") for pg in pypdf.PdfReader(p).pages)
-            import pdfplumber
-            with pdfplumber.open(p) as d: return "\n".join((pg.extract_text() or "") for pg in d.pages)
-        except Exception:
-            continue
-    return ""
-def docx(p):
-    try:
-        import docx as D
-        d = D.Document(p); parts = [x.text for x in d.paragraphs]
-        for tb in d.tables:
-            for row in tb.rows: parts.append(" | ".join(c.text for c in row.cells))
-        return "\n".join(parts)
-    except Exception:
-        try:
-            x = zipfile.ZipFile(p).read("word/document.xml").decode("utf-8", "replace")
-            return re.sub(r"<[^>]+>", " ", re.sub(r"</w:p>", "\n", x))
-        except Exception:
-            return ""
-def xlsx(p):
-    try:
-        import openpyxl
-        wb = openpyxl.load_workbook(p, data_only=True, read_only=True); parts = []
-        for ws in wb.worksheets:
-            parts.append("=== sheet " + ws.title)
-            for i, row in enumerate(ws.iter_rows(values_only=True)):
-                if i > 3000: parts.append("..."); break
-                if any(v is not None for v in row): parts.append(" | ".join("" if v is None else str(v) for v in row))
-        return "\n".join(parts)
-    except Exception:
-        return ""
-def pptx(p):
-    try:
-        z = zipfile.ZipFile(p); parts = []
-        for n in sorted(z.namelist()):
-            if n.startswith("ppt/slides/slide") and n.endswith(".xml"):
-                parts.append(re.sub(r"<[^>]+>", " ", z.read(n).decode("utf-8", "replace")))
-        return "\n".join(parts)
-    except Exception:
-        return ""
-for root in roots:
-    for dp, dn, fn in os.walk(root):
-        dn[:] = [d for d in dn if not d.startswith(".") and d not in ("node_modules", "__pycache__", "output", "submission")]
-        for f in sorted(fn):
-            p = os.path.join(dp, f); ext = os.path.splitext(f)[1].lower()
-            try: size = os.path.getsize(p)
-            except OSError: continue
-            text = ""
-            if time.time() - t0 < 240:
-                if ext == ".pdf": text = pdf(p)
-                elif ext == ".docx": text = docx(p)
-                elif ext in (".xlsx", ".xlsm"): text = xlsx(p)
-                elif ext == ".pptx": text = pptx(p)
-                elif ext in TEXT and size < 20_000_000:
-                    try: text = open(p, "rb").read(2_000_000).decode("utf-8", "replace")
-                    except Exception: text = ""
-            if text.strip():
-                dst = os.path.join(out, p.lstrip("/") + ".txt"); os.makedirs(os.path.dirname(dst), exist_ok=True)
-                open(dst, "w").write(text)
-            first = next((l.strip() for l in text.splitlines() if l.strip()), "")[:90]
-            rows.append(f"{p} | {size} B | {len(text)} chars text | {first}")
-open(os.path.join(out, "INDEX.txt"), "w").write("\n".join(rows))
-print("\n".join(rows))
-"""
-CORPUS_INDEX_CHARS = 24_000
-
-
-async def build_corpus(session: taskbridge.Session) -> str:
-  """Extracts text from the project files into /tmp/corpus; returns an index note."""
-  roots = [session.workdir]
-  for extra in ("/filesystem", "/app/files", "/app"):
-    if extra not in roots and extra in session.instruction:
-      roots.append(extra)
-  # walk each tree once: drop a root that lies inside another
-  roots = [r for r in roots if not any(o != r and (r.rstrip("/") + "/").startswith(o.rstrip("/") + "/") for o in roots)]
-  try:
-    await session.write_file("/tmp/ple_corpus.py", CORPUS_SCRIPT)
-    args = " ".join("'" + r.replace("'", "") + "'" for r in roots)
-    result = await session.exec(f"python3 /tmp/ple_corpus.py {args} 2>/dev/null", 300)
-  except (taskbridge.TaskError, RuntimeError, ValueError) as exc:
-    await session.log(f"corpus: failed {exc}")
-    return ""
-  index = (result.get("output") or "").strip()
-  if result.get("exit_code") != 0 or not index:
-    await session.log(f"corpus: unavailable (exit {result.get('exit_code')})")
-    return ""
-  n = index.count("\n") + 1
-  await session.log(f"corpus: {n} files indexed")
-  if len(index) > CORPUS_INDEX_CHARS:
-    index = index[:CORPUS_INDEX_CHARS] + "\n[... index truncated; full list in /tmp/corpus/INDEX.txt]"
-  return (
-      "\n\n---\n[Harness note] Project files found ({n}). A plain-text copy of each readable document is at"
-      " /tmp/corpus/<original absolute path>.txt (grep -ril there). Index: path | size | extracted chars | first line\n"
-      .replace("{n}", str(n)) + index)
-
-
 # Paths a task asks for: absolute container paths that end in a file name with
 # an extension. Folders (ending in "/") are not checked.
 PATH_RE = re.compile(r"(/(?:app|filesystem|workspace|data|home|mnt|output|srv|opt/task)[A-Za-z0-9_./+-]*\.[A-Za-z0-9]{1,6})\b")
@@ -1960,15 +1829,8 @@ VERIFIER_SYSTEM = """You are an independent senior engineer checking another eng
 issued. You can inspect the task container with bash and read_file (start in {workdir}); do not modify any file. \
 Check against the instruction: every requested file exists at the exact path, with the requested name and format, opens \
 correctly, and contains every requested section, table, field and number; numbers are consistent with the project files, \
-units are right, the governing code clauses are applied correctly, and nothing is left as a placeholder. For designs, schedules and \
-layouts, list the task's numeric rules (procedures, parameter schedules, catalogue capacities, code limits) and test \
-the deliverable against each one with python; any violated hard rule is a critical defect. Re-run key \
-calculations in python where cheap. Relative paths in the instruction are relative to the working directory \
-{workdir}; a deliverable written anywhere else is a critical defect. A text copy of the project documents is in \
-/tmp/corpus (INDEX.txt lists them): grep it for requirements, conditions of approval, review comments, tracker items, \
-code clauses and dates that the deliverables or the summary miss or contradict - missing a decisive project fact is a \
-major defect. Also check that the engineer's final summary itself states the direct answer and the key findings, \
-because reviewers read it. Be concrete and brief.
+units are right, the governing code clauses are applied correctly, and nothing is left as a placeholder. Re-run key \
+calculations in python where cheap. Be concrete and brief.
 
 Finish with your verdict and no tool call: the word PASS if the deliverables are complete and correct, otherwise the word \
 ISSUES followed by a numbered list of specific defects (file, what is wrong, what it should be), most important first."""
@@ -2051,21 +1913,6 @@ async def _review(self: Agent, text: str) -> str:
   # Paths in the instruction are often inputs; only flag those under folders
   # the instruction treats as outputs.
   outputs = [p for p in paths if re.search(r"/(output|outputs|submission|deliverables?|results?|report)s?/", p)]
-  rel_dirs = sorted(set(re.findall(r"(?<![\w/.-])((?:output|outputs|submission|deliverables)/)", instruction)))
-  for d in rel_dirs:
-    full = posixpath.join(session.workdir, d)
-    try:
-      res = await session.exec(f"find '{full}' -type f -size +0 2>/dev/null | head -1", 30)
-      empty = not (res.get("output") or "").strip()
-    except taskbridge.TaskError:
-      empty = False
-    if empty and not self.out_of_time:
-      await session.log(f"gate: {full} empty")
-      self.messages.append({"role": "user", "content": (
-          f"The instruction asks for the answer files under {d} in the working directory, i.e. {full}, but {full}"
-          " has no files. (Relative paths are relative to the working directory, not /app.) Move or re-create every"
-          f" deliverable under {full} now, check with ls -la {full}, then give your final answer.")})
-      text = await self.loop()
   for _ in range(2):
     if self.out_of_time:
       return text
@@ -2079,17 +1926,6 @@ async def _review(self: Agent, text: str) -> str:
     text = await self.loop()
   left = session.time_left()
   total = left + (time.monotonic() - self.started) if left is not None else None
-  if (total and not self.out_of_time and time.monotonic() - self.started < 0.12 * total
-      and left > 20 * 60):
-    await session.log("audit: finished early, asking for a source audit")
-    self.messages.append({"role": "user", "content": (
-        "You finished quickly. Before the review: go through /tmp/corpus/INDEX.txt and list every project document you"
-        " have not opened that could change the answer (approvals and their conditions, comment letters, trackers,"
-        " meeting notes, emails, specifications, schedules, calculations). Read them (grep /tmp/corpus for the key"
-        " terms), then correct and extend the deliverables and your final answer with anything decisive you find."
-        " Cite the source documents.")})
-    text = await self.loop()
-    left = session.time_left()
   if self.out_of_time or left is None or left < VERIFY_MIN_SEC + self.finish_margin:
     return text
   budget = max(VERIFY_MIN_SEC / 2, min(VERIFY_SHARE * total, (left - self.finish_margin) / 3))
