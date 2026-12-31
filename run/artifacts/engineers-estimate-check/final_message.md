@@ -1,0 +1,19 @@
+All three reported defects were real. I verified each against the source documents and fixed every one; none were waved away.
+
+**Disposition of the three defects**
+
+1. **Missing 30-inch RCP (basin outlet → shared outfall stub) — confirmed, fixed by adding it.** Sheets C-6 and C-9 (Cross-Section A–A′ and Detail — Outlet Control Structure) show the reach: invert 2,851.00′ at the headwall face, sloped 0.25% to the existing stub at 2,850.75′. No stationing is printed, but the drop (0.25 ft) at 0.25% derives exactly **100.00 LF**. Sched. **2.03** (30-inch RCP Class III, in trench, complete in place, incl. connections) applies at $138.00/LF → **+$13,800 added** to the corrected subtotal as new item 2.03, listed as item N in the reconciliation (the $2,300 item 2.99 allowance covers only the field connection to the Phase 2 stub — no double count). The derivation is stated expressly in the memo with a field-verification action for the 11/30/2026 resubmittal.
+
+2. **Manhole extra depth (Sched. 2.38) — confirmed, fixed by pricing it.** The schedule does have a matching item, so flagging exceeded the instruction's narrow flag authority. Seven manholes exceed item 2.36's 10-ft limit by rim-to-invert-out (S-6 0.71; S-7 1.29; S-8 2.08; S-10 3.49; S-11 4.03; S-12 4.68; S-14 5.74 = **22.02 VF × $685.00 = $15,083.70 → $15,084**, extension to the dollar) and is now **added to the corrected subtotal**. The depth convention (rim-to-invert-out, the only depth computable from Sheet C-8/HGL) is stated expressly in the memo, with a Revision-1 adjustment path if the County adopts another convention. Item F (Type G inlets) stays flagged — correctly — because the schedule has no Type G base item at all; 2.31's extra-depth pricing applies only to Type A.
+
+3. **Item 2.44 arithmetic — confirmed, fixed.** 6.40 ac-ft × 43,560 = 278,784 CF ÷ 27 = **10,325.33 CY carried at face (not truncated) × $9.75 = exactly $100,672.00** (Δ vs carried = +$3,172). The change log and the §3 tabulation now show the same numbers.
+
+**Revised results (all cross-checked, Sched. Sec. 12.02 extensions to the dollar, pipes rounded up, bond rounded up to next $1,000)**
+- Corrected Section 2 subtotal: **$1,314,179** (was $1,276,934; net **+$37,245** = −2,100 (2.35→2.36) +3,172 (2.44) +13,800 (2.03) +15,084 (2.38) +7,289 (2.47 ramp))
+- Construction subtotal (Sections 1–8): **$4,893,810.75**; + Section 9 allowances $500,000 → unrounded **$5,393,810.75**
+- **Revised rounded bond figure: $5,394,000** (was $5,357,000; increase **+$37,000**, +0.69%; round-up absorbs $189.25)
+- Still flagged, not priced (nothing matching in the Sched.): Type G curb inlets (carried $58,200 retained; ≈ +$19k–$33k depth exposure), grouted D50=12″ spillway apron (nearest ≈ $4,267), articulated-concrete-block weir, chain-link privacy gate, plus the noted confirmations (fence LF, drop inlets, 60 CY cast-in-place junction scope, S-15 structure type). Remaining flag exposure ≈ +$31,000–$46,000.
+- The 2.30 carried amount, all "Actual" handling (2.45), the carried quantities where plans give no dimensions/stationing, the pipe rounding, and the hold-release recommendation are unchanged.
+
+**Deliverable** (rewritten, re-rendered, re-verified — valid .docx, 9 pages, letter size, footer/page numbers, tables intact):
+`/filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx` — line-by-line table with per-sheet sources, corrected subtotal, revised $5,394,000 bond figure, reconciliation items A–N, and a Revision-1 action list for the surety release. Note: the working memo is accurate to the project record; if the County reprices the flagged Type G inlets or changes the depth convention, the memo directs adjustment in Revision 1 rather than silent change.
