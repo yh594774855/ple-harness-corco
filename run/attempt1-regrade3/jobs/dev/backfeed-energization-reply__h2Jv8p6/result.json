@@ -1,0 +1,124 @@
+{
+    "id": "752091d9-0067-49b4-ac67-fe30c1eebb5d",
+    "task_name": "ple/backfeed-energization-reply",
+    "trial_name": "backfeed-energization-reply__h2Jv8p6",
+    "trial_uri": "file:///home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev/backfeed-energization-reply__h2Jv8p6",
+    "task_id": {
+        "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-replay-tasks/backfeed-energization-reply"
+    },
+    "source": null,
+    "task_checksum": "bb5355e6b35689cb79e06072d84b5278495e0f2adbeafbe0b50bc7c0d1daa439",
+    "config": {
+        "task": {
+            "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-replay-tasks/backfeed-energization-reply",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "backfeed-energization-reply__h2Jv8p6",
+        "trials_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": null,
+            "import_path": "kit.replay_agent:ReplayAgent",
+            "model_name": "replay",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "artifacts": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-replay",
+                "harness": "ple-harness-corco"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": null,
+            "import_path": "kit.harbor_docker:KitDockerEnvironment",
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [
+                "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/task-limits.yaml"
+            ],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "02af6644-52eb-45bb-99d6-7de7034d01d4"
+    },
+    "agent_info": {
+        "name": "plebench-replay",
+        "version": "artifacts of ple-harness-corco",
+        "model_info": {
+            "name": "replay",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": {
+            "replay": true,
+            "replay_notes": [
+                "wrote 104 file(s)"
+            ]
+        }
+    },
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev/backfeed-energization-reply__h2Jv8p6/verifier/reward.txt or /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev/backfeed-energization-reply__h2Jv8p6/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/trial.py\", line 354, in run\n    await self._run()\n  File \"/home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/single_step.py\", line 98, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n    )\n    ^\n  File \"/home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/trial/trial.py\", line 605, in _run_separate_verifier\n    return await asyncio.wait_for(\n           ^^^^^^^^^^^^^^^^^^^^^^^\n        verifier.verify(), timeout=timeout_sec\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/lib/python3.14/asyncio/tasks.py\", line 488, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/runner/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/verifier/verifier.py\", line 232, in verify\n    raise RewardFileNotFoundError(\n    ...<3 lines>...\n    )\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev/backfeed-energization-reply__h2Jv8p6/verifier/reward.txt or /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1-regrade3/jobs/dev/backfeed-energization-reply__h2Jv8p6/verifier/reward.json\n",
+        "occurred_at": "2026-12-31T04:35:37.057627"
+    },
+    "started_at": "2026-12-31T04:31:14.684445Z",
+    "finished_at": "2026-12-31T04:35:37.058550Z",
+    "environment_setup": {
+        "started_at": "2026-12-31T04:31:14.845666Z",
+        "finished_at": "2026-12-31T04:31:19.032558Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-31T04:34:45.873402Z",
+        "finished_at": "2026-12-31T04:34:45.873479Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-31T04:34:45.873564Z",
+        "finished_at": "2026-12-31T04:34:51.376871Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-31T04:35:08.284755Z",
+        "finished_at": "2026-12-31T04:35:37.056103Z"
+    },
+    "step_results": null
+}
