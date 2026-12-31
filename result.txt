@@ -1,0 +1,31 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 34 files:   0%|          | 0/34 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/environment/filesystem/dc_model__hall_seed005_d100__mep_routing/input/F-101.png
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/environment/Dockerfile
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+Fetching 34 files:   3%|▎         | 1/34 [00:00<00:10,  3.12it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/environment/filesystem/dc_model__hall_seed005_d100__mep_routing/output/solution.py
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/environment/requirements.txt
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/instruction.md
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/tests/canary/solution.py
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/tests/evaluator/frontier_eval/dc_model/__init__.py
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/data-hall-mep-routing-offset/task.toml
+Rate limited. Waiting 107.0s before retry [Retry 1/5].
+Fetching 34 files:  21%|██        | 7/34 [01:47<07:11, 15.99s/it]Fetching 34 files:  29%|██▉       | 10/34 [01:47<03:54,  9.77s/it]Fetching 34 files:  41%|████      | 14/34 [01:47<01:52,  5.61s/it]Fetching 34 files:  79%|███████▉  | 27/34 [01:47<00:13,  1.89s/it]Fetching 34 files: 100%|██████████| 34/34 [01:47<00:00,  3.16s/it]
+building ple-harness-corco ...
+building data-hall-mep-routing-offset's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                          score  status
+data-hall-mep-routing-offset  0.000  ok (2394 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
