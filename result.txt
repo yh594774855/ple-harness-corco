@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 55 files:   0%|          | 0/55 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/Dockerfile
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv
+Rate limited. Waiting 90.0s before retry [Retry 1/5].
+Fetching 55 files:   2%|▏         | 1/55 [01:30<1:21:19, 90.36s/it]Fetching 55 files:  15%|█▍        | 8/55 [01:30<06:26,  8.23s/it]  Fetching 55 files:  27%|██▋       | 15/55 [01:30<02:23,  3.59s/it]Fetching 55 files:  36%|███▋      | 20/55 [01:30<01:20,  2.29s/it]Fetching 55 files:  45%|████▌     | 25/55 [01:30<00:45,  1.52s/it]Fetching 55 files:  55%|█████▍    | 30/55 [01:31<00:25,  1.03s/it]Fetching 55 files:  69%|██████▉   | 38/55 [01:31<00:10,  1.68it/s]Fetching 55 files:  84%|████████▎ | 46/55 [01:31<00:03,  2.65it/s]Fetching 55 files:  98%|█████████▊| 54/55 [01:31<00:00,  3.97it/s]Fetching 55 files: 100%|██████████| 55/55 [01:31<00:00,  1.67s/it]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                    score  status
+frame-extension-method  0.331  ok (1250 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.331 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
