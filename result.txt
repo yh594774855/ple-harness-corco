@@ -1,0 +1,32 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/HR/Billing/billing_by_engineer_2025.xlsx
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/HR/CFDME_Compensation_Quota_Policy_rev3.pdf
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/HR/CFDME_Remediation_Procedure_rev2.pdf
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/Ops/Mulshi/WO_draft_CPL_batch4.docx
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/Dockerfile
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/Ops/HPC/cluster_job_accounting_2025Q3.csv
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/fire-test-validation-memo/environment/filesystem/Firm/Ops/CFDME_staffing_assignments.xlsx
+Rate limited. Waiting 210.0s before retry [Retry 1/5].
+Fetching 65 files:   2%|▏         | 1/65 [03:30<3:44:26, 210.41s/it]Fetching 65 files:  14%|█▍        | 9/65 [03:30<15:49, 16.95s/it]   Fetching 65 files:  26%|██▌       | 17/65 [03:30<05:52,  7.34s/it]Fetching 65 files:  37%|███▋      | 24/65 [03:30<02:56,  4.30s/it]Fetching 65 files:  46%|████▌     | 30/65 [03:31<01:40,  2.86s/it]Fetching 65 files:  54%|█████▍    | 35/65 [03:31<01:01,  2.05s/it]Fetching 65 files:  62%|██████▏   | 40/65 [03:31<00:36,  1.46s/it]Fetching 65 files:  69%|██████▉   | 45/65 [03:31<00:20,  1.04s/it]Fetching 65 files:  78%|███████▊  | 51/65 [03:31<00:09,  1.43it/s]Fetching 65 files:  86%|████████▌ | 56/65 [03:31<00:04,  1.96it/s]Fetching 65 files:  94%|█████████▍| 61/65 [03:31<00:01,  2.70it/s]Fetching 65 files: 100%|██████████| 65/65 [03:32<00:00,  3.39it/s]Fetching 65 files: 100%|██████████| 65/65 [03:32<00:00,  3.26s/it]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+building fire-test-validation-memo's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                       score  status
+fire-test-validation-memo  0.438  ok (547 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.438 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
