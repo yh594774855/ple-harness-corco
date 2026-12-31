@@ -1,0 +1,33 @@
+{
+ "submission": "ple-harness-corco",
+ "stages": [
+  {
+   "name": "submission.yaml",
+   "status": "pass",
+   "detail": "ple-harness-corco: google-cloud/gemini-3.8-flash, egress none"
+  },
+  {
+   "name": "files",
+   "status": "pass",
+   "detail": "9 files"
+  },
+  {
+   "name": "build",
+   "status": "pass",
+   "detail": "bundle 115 MiB, built in 25 s; image plebench-serve:1119b3e3d83a9b5b"
+  },
+  {
+   "name": "model",
+   "status": "fail",
+   "detail": "google-cloud/gemini-3.8-flash through the egress proxy: HTTP 403: error code: 1010\n\n  check the key, the model name and that its host is reachable"
+  }
+ ],
+ "requested": [
+  "cancel"
+ ],
+ "unready": "",
+ "untested": [
+  "cancel (did not run)"
+ ],
+ "ready": false
+}
