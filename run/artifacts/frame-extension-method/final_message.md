@@ -1,0 +1,1 @@
+The reviewer raises three points. Point 1 is legitimate — I created the stray `/filesystem/output/` tree against instructions; it must go. Point 2 is a real ambiguity worth eliminating outright. Point 3 needs re-verification. Let me first check the facts (diff between the two trees, B-zone column positions, and the exact yard peak) before changing anything:

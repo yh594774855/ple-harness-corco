@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 55 files:   0%|          | 0/55 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting GET https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/frame-extension-method/environment/Dockerfile
+Rate limited. Waiting 207.0s before retry [Retry 1/5].
+Fetching 55 files:   2%|▏         | 1/55 [03:27<3:06:25, 207.14s/it]Fetching 55 files:  20%|██        | 11/55 [03:27<09:56, 13.56s/it]  Fetching 55 files:  42%|████▏     | 23/55 [03:27<02:46,  5.22s/it]Fetching 55 files:  64%|██████▎   | 35/55 [03:27<00:55,  2.78s/it]Fetching 55 files:  84%|████████▎ | 46/55 [03:27<00:15,  1.73s/it]Fetching 55 files: 100%|██████████| 55/55 [03:27<00:00,  3.78s/it]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                    score  status
+frame-extension-method  0.360  ok (6015 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.360 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
