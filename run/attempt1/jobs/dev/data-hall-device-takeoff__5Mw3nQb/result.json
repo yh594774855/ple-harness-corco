@@ -1,0 +1,136 @@
+{
+    "id": "ab695e5c-e7fe-4878-9879-8f594e3d05e7",
+    "task_name": "ple/data-hall-device-takeoff",
+    "trial_name": "data-hall-device-takeoff__5Mw3nQb",
+    "trial_uri": "file:///home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev/data-hall-device-takeoff__5Mw3nQb",
+    "task_id": {
+        "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/tasks/data-hall-device-takeoff"
+    },
+    "source": null,
+    "task_checksum": "cd7dde5c504c5e67529643162627883b4b833278234b68f7cbeac6401dfe1954",
+    "config": {
+        "task": {
+            "path": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/tasks/data-hall-device-takeoff",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "data-hall-device-takeoff__5Mw3nQb",
+        "trials_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/jobs/dev",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": null,
+            "import_path": "kit.harbor_agent:ServeAgent",
+            "model_name": "google-cloud/gemini-3.8-flash",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "harness": "ple-harness-corco",
+                "image": "plebench-serve:767687a0bf4ed8af",
+                "serve": "/opt/harness/venv/bin/python /opt/harness/src/serve.py",
+                "allow": [],
+                "exceptions": [
+                    "168-107-69-133.sslip.io:443"
+                ],
+                "run": "15a22ac73c74",
+                "deliverables": {
+                    "data-hall-device-takeoff": [
+                        "/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip"
+                    ]
+                },
+                "env_file": "/home/runner/.cache/plebench/.kit/private_env/2933-36dd9dc97eba/serve.env"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": null,
+            "import_path": "kit.harbor_docker:KitDockerEnvironment",
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [
+                "/home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/task-limits.yaml"
+            ],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "904e594b-f98e-4e85-a2ed-226a3e6fdb92"
+    },
+    "agent_info": {
+        "name": "plebench-serve",
+        "version": "ple-harness-corco (plebench-serve:767687a0bf4ed8af)",
+        "model_info": {
+            "name": "gemini-3.8-flash",
+            "provider": "google-cloud"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 14456611,
+        "n_cache_tokens": 12214656,
+        "n_output_tokens": 250341,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": {
+            "serve_status": "completed",
+            "serve_requests": 192,
+            "serve_models": [
+                "gemini-3.8-flash"
+            ]
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.104348
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-31T04:09:59.372868Z",
+    "finished_at": "2026-12-31T04:54:31.383045Z",
+    "environment_setup": {
+        "started_at": "2026-12-31T04:09:59.455256Z",
+        "finished_at": "2026-12-31T04:11:11.884121Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-31T04:11:11.884181Z",
+        "finished_at": "2026-12-31T04:11:13.528706Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-31T04:11:13.528841Z",
+        "finished_at": "2026-12-31T04:53:54.855102Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-31T04:54:07.208423Z",
+        "finished_at": "2026-12-31T04:54:31.383031Z"
+    },
+    "step_results": null
+}
