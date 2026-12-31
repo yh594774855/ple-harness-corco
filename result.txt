@@ -1,0 +1,48 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   3%|▎         | 2/65 [00:00<00:03, 16.15it/s]Fetching 65 files:  14%|█▍        | 9/65 [00:00<00:01, 41.87it/s]Fetching 65 files:  23%|██▎       | 15/65 [00:00<00:01, 48.95it/s]Fetching 65 files:  34%|███▍      | 22/65 [00:00<00:00, 54.16it/s]Fetching 65 files:  45%|████▍     | 29/65 [00:00<00:00, 55.29it/s]Fetching 65 files:  55%|█████▌    | 36/65 [00:00<00:00, 59.39it/s]Fetching 65 files:  68%|██████▊   | 44/65 [00:00<00:00, 63.94it/s]Fetching 65 files:  78%|███████▊  | 51/65 [00:00<00:00, 65.56it/s]Fetching 65 files:  89%|████████▉ | 58/65 [00:00<00:00, 64.84it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 59.89it/s]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                  score  status
+wind-diaphragm-shear  0.000  ok (4728 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+artifacts/: 0 of 29 dev tasks usable, 1 empty, 28 missing
+  REFUSED  no dev task in artifacts/ has usable artifacts (see each task's reasons)
+  warning  28 of 29 dev tasks have no folder and count 0: data-hall-mep-routing, fire-test-validation-memo, data-hall-mep-routing-offset, eor-review-corrections, foundation-strategy and 23 more
+  missing  data-hall-mep-routing
+  missing  fire-test-validation-memo
+  missing  data-hall-mep-routing-offset
+  missing  eor-review-corrections
+  missing  foundation-strategy
+  missing  landscape-sheet-revision
+  missing  data-center-site-model
+  missing  engineers-estimate-check
+  missing  footing-settlement-verification
+  missing  solar-supplemental-review
+  missing  solar-witness-test-package
+  missing  frame-extension-method
+  missing  fire-solve-convergence
+  missing  les-mesh-resolution
+  missing  mv-conveyance-study
+  missing  data-hall-device-takeoff
+  missing  division-26-specifications
+  missing  heat-rejection-life-cycle-cost
+  missing  cooling-water-flush-plan
+  empty    wind-diaphragm-shear  (0 file(s), 0.4 MiB)
+           refused: nothing this task's grader reads: no file under files/ (its grader does not read final_message.md)
+  missing  seismic-diaphragm-shear
+  missing  roof-deck-design
+  missing  fill-compaction-acceptance
+  missing  shoring-design-verification
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
+the server would refuse these artifacts (the REFUSED lines above)
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=1

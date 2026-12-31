@@ -1,0 +1,1 @@
+Let me now re-read the criteria and spec fully to capture every deliverable requirement.
