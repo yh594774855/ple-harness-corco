@@ -1,0 +1,31 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 60 files:   0%|          | 0/60 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/Dockerfile
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-401_fire_alarm_riser.dxf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-601_one_line_diagram.dxf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-601_one_line_REV_A_SUPERSEDED.pdf
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/output/.keep
+Rate limited. Waiting 117.0s before retry [Retry 1/5].
+Fetching 60 files:   2%|▏         | 1/60 [00:00<00:46,  1.26it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-611_level_1_power_plan.dxf
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-612_level_2_power_plan.dxf
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/lv-cable-sizing/environment/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-613_roof_power_plan.dxf
+Rate limited. Waiting 116.0s before retry [Retry 1/5].
+Fetching 60 files:   7%|▋         | 4/60 [01:57<29:28, 31.59s/it]Fetching 60 files:  12%|█▏        | 7/60 [01:57<12:56, 14.66s/it]Fetching 60 files:  23%|██▎       | 14/60 [01:57<04:02,  5.27s/it]Fetching 60 files:  37%|███▋      | 22/60 [01:57<01:38,  2.58s/it]Fetching 60 files:  50%|█████     | 30/60 [01:57<00:44,  1.50s/it]Fetching 60 files:  62%|██████▏   | 37/60 [01:57<00:22,  1.01it/s]Fetching 60 files:  75%|███████▌  | 45/60 [01:57<00:09,  1.57it/s]Fetching 60 files:  88%|████████▊ | 53/60 [01:57<00:02,  2.35it/s]Fetching 60 files: 100%|██████████| 60/60 [01:58<00:00,  1.97s/it]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task             score  status
+lv-cable-sizing  0.092  ok (1551 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.092 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0

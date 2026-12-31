@@ -1,0 +1,34 @@
+{
+  "submission": "ple-harness-corco",
+  "model": "google-cloud/gemini-3.8-flash",
+  "score": 0.092468,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "claude-opus-5-5",
+  "date": "2026-12-31T05:42:40Z",
+  "submission_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "lv-cable-sizing",
+      "score": 0.092468,
+      "reward": 0.092468,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 1551,
+      "trial": "attempt1/jobs/dev/lv-cable-sizing__2cJqSaW",
+      "tokens": {
+        "input": 7515967,
+        "cache": 3806592,
+        "output": 260093
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
