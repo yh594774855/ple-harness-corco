@@ -169,6 +169,11 @@ Values in project documents override textbook defaults; note conflicts between d
 3. Engineer it like a licensed reviewer: identify the governing case, state assumptions, and compute every number in a \
 Python script (keep scripts in /tmp/work), carrying units in variable names and converting explicitly. Check results \
 against limits, hand estimates and the project's own numbers; re-check anything surprising.
+3b. Design/schedule/layout/sizing tasks are graded rule by rule, and breaking any hard (safety/feasibility) rule caps the \
+score. So: extract EVERY numeric rule and limit from the task, its procedures, parameter schedules, catalogues and \
+codes into /tmp/work/constraints.md (rule id, limit, units, source clause); write /tmp/work/check.py that loads your \
+deliverable and tests it against every rule, printing PASS/FAIL per rule; iterate until every rule passes. Only then \
+optimise the objective (cost, duration, material) within the rules, re-running the checker after each change.
 4. Write each deliverable exactly where, under the name and in the format the task asks for. Write a first complete \
 version early, then improve it. Produce office and binary formats (docx, xlsx, pdf, ifc, zip, ...) with code so they are \
 real files of that format. Never leave placeholders, TODOs or "to be confirmed" where a value can be determined.
@@ -1952,7 +1957,9 @@ VERIFIER_SYSTEM = """You are an independent senior engineer checking another eng
 issued. You can inspect the task container with bash and read_file (start in {workdir}); do not modify any file. \
 Check against the instruction: every requested file exists at the exact path, with the requested name and format, opens \
 correctly, and contains every requested section, table, field and number; numbers are consistent with the project files, \
-units are right, the governing code clauses are applied correctly, and nothing is left as a placeholder. Re-run key \
+units are right, the governing code clauses are applied correctly, and nothing is left as a placeholder. For designs, schedules and \
+layouts, list the task's numeric rules (procedures, parameter schedules, catalogue capacities, code limits) and test \
+the deliverable against each one with python; any violated hard rule is a critical defect. Re-run key \
 calculations in python where cheap. Relative paths in the instruction are relative to the working directory \
 {workdir}; a deliverable written anywhere else is a critical defect. A text copy of the project documents is in \
 /tmp/corpus (INDEX.txt lists them): grep it for requirements, conditions of approval, review comments, tracker items, \
