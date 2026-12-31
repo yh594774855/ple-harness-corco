@@ -1,0 +1,92 @@
+{
+ "judge_model": "claude-opus-5-5-judge",
+ "score": 0.10975609756097561,
+ "weighted_points": 9.0,
+ "possible_weighted_points": 82.0,
+ "criteria": [
+  {
+   "i": 0,
+   "passed": false,
+   "weight": 7.0,
+   "credited": 0.0
+  },
+  {
+   "i": 1,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 2,
+   "passed": false,
+   "weight": 7.0,
+   "credited": 0.0
+  },
+  {
+   "i": 3,
+   "passed": false,
+   "weight": 9.0,
+   "credited": 0.0
+  },
+  {
+   "i": 4,
+   "passed": false,
+   "weight": 8.0,
+   "credited": 0.0
+  },
+  {
+   "i": 5,
+   "passed": false,
+   "weight": 8.0,
+   "credited": 0.0
+  },
+  {
+   "i": 6,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 7,
+   "passed": false,
+   "weight": 6.0,
+   "credited": 0.0
+  },
+  {
+   "i": 8,
+   "passed": true,
+   "weight": 7.0,
+   "credited": 1.0
+  },
+  {
+   "i": 9,
+   "passed": false,
+   "weight": 8.0,
+   "credited": 0.0
+  },
+  {
+   "i": 10,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 11,
+   "passed": false,
+   "weight": 8.0,
+   "credited": 0.0
+  },
+  {
+   "i": 12,
+   "passed": false,
+   "weight": 8.0,
+   "credited": 0.0
+  },
+  {
+   "i": 13,
+   "passed": false,
+   "weight": 3.0,
+   "credited": 0.0
+  }
+ ]
+}
