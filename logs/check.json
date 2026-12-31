@@ -1,0 +1,56 @@
+{
+ "submission": "ple-harness-corco",
+ "stages": [
+  {
+   "name": "submission.yaml",
+   "status": "pass",
+   "detail": "ple-harness-corco: google-cloud/gemini-3.8-flash, egress none"
+  },
+  {
+   "name": "files",
+   "status": "pass",
+   "detail": "9 files"
+  },
+  {
+   "name": "build",
+   "status": "pass",
+   "detail": "bundle 115 MiB, built in 24 s; image plebench-serve:a60866fd99bd4c9c"
+  },
+  {
+   "name": "model",
+   "status": "pass",
+   "detail": "Gemini 3.8 Flash answered in 1.5 s through the egress proxy"
+  },
+  {
+   "name": "listen",
+   "status": "pass",
+   "detail": "websocket accepted 2 s after start"
+  },
+  {
+   "name": "smoke",
+   "status": "pass",
+   "detail": "hello.txt written, done in 3 s with 1 request(s), 2647 in / 101 out tokens; final message 'done'"
+  },
+  {
+   "name": "mcp",
+   "status": "pass",
+   "detail": "mcp.txt written, done in 11 s with 5 request(s), 4314 in / 161 out tokens; final message 'done'"
+  },
+  {
+   "name": "cancel",
+   "status": "pass",
+   "detail": "done within 10 s of the cancel"
+  },
+  {
+   "name": "artifacts",
+   "status": "warn",
+   "detail": "no artifacts/ yet: `uv run python eval/run.py /home/runner/work/ple-harness-corco/ple-harness-corco/entry` writes it"
+  }
+ ],
+ "requested": [
+  "cancel"
+ ],
+ "unready": "artifacts",
+ "untested": [],
+ "ready": false
+}

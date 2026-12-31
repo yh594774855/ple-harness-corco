@@ -1,0 +1,6 @@
+{"t": 1798688797.499, "kind": "start", "allow": [], "exceptions": ["168-107-69-133.sslip.io:443"], "forward": "serve:8765"}
+{"t": 1798688800.311, "kind": "allowed", "method": "CONNECT", "host": "168-107-69-133.sslip.io", "port": 443, "address": "168-107-69-133.sslip.io", "reason": "the evaluator's model server"}
+{"t": 1798688802.352, "kind": "closed", "host": "168-107-69-133.sslip.io", "port": 443, "bytes_up": 6600, "bytes_down": 10719}
+{"t": 1798688802.605, "kind": "allowed", "method": "CONNECT", "host": "168-107-69-133.sslip.io", "port": 443, "address": "168-107-69-133.sslip.io", "reason": "the evaluator's model server"}
+{"t": 1798688809.427, "kind": "closed", "host": "168-107-69-133.sslip.io", "port": 443, "bytes_up": 7418, "bytes_down": 10951}
+{"t": 1798688809.515, "kind": "allowed", "method": "CONNECT", "host": "168-107-69-133.sslip.io", "port": 443, "address": "168-107-69-133.sslip.io", "reason": "the evaluator's model server"}

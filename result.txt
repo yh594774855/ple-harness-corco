@@ -1,0 +1,42 @@
+[PASS] submission.yaml: ple-harness-corco: google-cloud/gemini-3.8-flash, egress none
+[PASS] files: 9 files
+[PASS] build: bundle 115 MiB, built in 24 s; image plebench-serve:a60866fd99bd4c9c
+[PASS] model: Gemini 3.8 Flash answered in 1.5 s through the egress proxy
+[PASS] listen: websocket accepted 2 s after start
+[PASS] smoke: hello.txt written, done in 3 s with 1 request(s), 2647 in / 101 out tokens; final message 'done'
+[PASS] mcp: mcp.txt written, done in 11 s with 5 request(s), 4314 in / 161 out tokens; final message 'done'
+[PASS] cancel: done within 10 s of the cancel
+[WARN] artifacts: no artifacts/ yet: `uv run python eval/run.py /home/runner/work/ple-harness-corco/ple-harness-corco/entry` writes it
+
+the stages that ran pass, but a submission also holds the harness's dev-set artifacts: run `uv run python eval/run.py <entry>`, which writes artifacts/ into the entry, then commit it with the harness (docs/artifacts.md) (logs in /home/runner/.cache/plebench/ple-harness-corco)
+no artifacts folder: 0 of 29 dev tasks usable, 29 missing
+  REFUSED  no artifacts/ folder: run `uv run python eval/run.py <your entry>`, which writes it, then commit it (docs/artifacts.md)
+  missing  data-hall-mep-routing
+  missing  fire-test-validation-memo
+  missing  data-hall-mep-routing-offset
+  missing  eor-review-corrections
+  missing  foundation-strategy
+  missing  landscape-sheet-revision
+  missing  data-center-site-model
+  missing  engineers-estimate-check
+  missing  footing-settlement-verification
+  missing  solar-supplemental-review
+  missing  solar-witness-test-package
+  missing  frame-extension-method
+  missing  fire-solve-convergence
+  missing  les-mesh-resolution
+  missing  mv-conveyance-study
+  missing  data-hall-device-takeoff
+  missing  division-26-specifications
+  missing  heat-rejection-life-cycle-cost
+  missing  cooling-water-flush-plan
+  missing  wind-diaphragm-shear
+  missing  seismic-diaphragm-shear
+  missing  roof-deck-design
+  missing  fill-compaction-acceptance
+  missing  shoring-design-verification
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
