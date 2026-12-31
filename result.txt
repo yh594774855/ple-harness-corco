@@ -1,0 +1,31 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 73 files:   0%|          | 0/73 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFC_3-220-01_Geotechnical_Engineering_2012_c3.pdf
+Rate limited. Waiting 16.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFC_3-220-10N_Soil_Mechanics_2005_CANCELLED.pdf
+Rate limited. Waiting 16.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/cost/AV-CR-2604_bid_schedule_Rev1.xlsx
+Rate limited. Waiting 15.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/cost/Kettleridge_Ground_Systems_budget_proposal.pdf
+Rate limited. Waiting 15.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/civil/AV-CR-2604_grading_and_groundwater_record.pdf
+Rate limited. Waiting 15.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/output/.keep
+Rate limited. Waiting 15.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/Dockerfile
+Rate limited. Waiting 15.0s before retry [Retry 1/5].
+Fetching 73 files:   1%|▏         | 1/73 [00:00<00:42,  1.70it/s]Fetching 73 files:   3%|▎         | 2/73 [00:00<00:33,  2.12it/s]Fetching 73 files:   4%|▍         | 3/73 [00:01<00:31,  2.25it/s]Fetching 73 files:   5%|▌         | 4/73 [00:01<00:26,  2.58it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/foundation-strategy/environment/filesystem/dc_structural__foundation_strategy__blind/project/geotech/AV-CR-2604_Geotechnical_Addendum_1_SUPERSEDED.pdf
+Rate limited. Waiting 14.0s before retry [Retry 1/5].
+Fetching 73 files:   7%|▋         | 5/73 [00:15<05:47,  5.12s/it]Fetching 73 files:  15%|█▌        | 11/73 [00:15<01:18,  1.26s/it]Fetching 73 files:  26%|██▌       | 19/73 [00:15<00:28,  1.89it/s]Fetching 73 files:  34%|███▍      | 25/73 [00:15<00:15,  3.02it/s]Fetching 73 files:  41%|████      | 30/73 [00:15<00:10,  4.18it/s]Fetching 73 files:  48%|████▊     | 35/73 [00:15<00:06,  5.77it/s]Fetching 73 files:  53%|█████▎    | 39/73 [00:16<00:05,  6.56it/s]Fetching 73 files:  58%|█████▊    | 42/73 [00:16<00:04,  7.73it/s]Fetching 73 files:  66%|██████▌   | 48/73 [00:16<00:02, 11.44it/s]Fetching 73 files:  77%|███████▋  | 56/73 [00:16<00:00, 17.77it/s]Fetching 73 files:  88%|████████▊ | 64/73 [00:16<00:00, 24.83it/s]Fetching 73 files:  99%|█████████▊| 72/73 [00:16<00:00, 31.75it/s]Fetching 73 files: 100%|██████████| 73/73 [00:17<00:00,  4.26it/s]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                 score  status
+foundation-strategy  0.084  ok (2361 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.084 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
