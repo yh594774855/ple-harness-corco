@@ -1,0 +1,31 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 117 files:   0%|          | 0/117 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/correspondence/production_rate_schedule.xlsx
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/output/.keep
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/contract/ecfr_48cfr52_236_25.xml
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/Dockerfile
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/correspondence/ppi_rfi_log.xlsx
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/contract/solicitation_schedule.csv
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/correspondence/co_memo_change_numbers_and_issue.docx
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/eor-review-corrections/environment/filesystem/dc_structural__eor_revision__blind/project/contract/ecfr_48cfr36.xml
+Rate limited. Waiting 187.0s before retry [Retry 1/5].
+Fetching 117 files:   1%|          | 1/117 [03:07<6:02:10, 187.33s/it]Fetching 117 files:   5%|▌         | 6/117 [03:07<42:35, 23.03s/it]   Fetching 117 files:   9%|▉         | 11/117 [03:07<18:05, 10.24s/it]Fetching 117 files:  15%|█▍        | 17/117 [03:07<08:44,  5.25s/it]Fetching 117 files:  20%|█▉        | 23/117 [03:07<04:51,  3.10s/it]Fetching 117 files:  24%|██▍       | 28/117 [03:07<03:06,  2.09s/it]Fetching 117 files:  28%|██▊       | 33/117 [03:08<02:00,  1.43s/it]Fetching 117 files:  33%|███▎      | 39/117 [03:08<01:12,  1.07it/s]Fetching 117 files:  38%|███▊      | 44/117 [03:08<00:48,  1.51it/s]Fetching 117 files:  42%|████▏     | 49/117 [03:08<00:32,  2.11it/s]Fetching 117 files:  47%|████▋     | 55/117 [03:08<00:19,  3.12it/s]Fetching 117 files:  51%|█████▏    | 60/117 [03:08<00:13,  4.25it/s]Fetching 117 files:  56%|█████▌    | 65/117 [03:08<00:09,  5.71it/s]Fetching 117 files:  61%|██████    | 71/117 [03:08<00:05,  8.09it/s]Fetching 117 files:  66%|██████▌   | 77/117 [03:09<00:03, 11.13it/s]Fetching 117 files:  70%|███████   | 82/117 [03:09<00:03, 10.08it/s]Fetching 117 files:  74%|███████▍  | 87/117 [03:09<00:02, 12.64it/s]Fetching 117 files:  80%|████████  | 94/117 [03:10<00:01, 16.70it/s]Fetching 117 files:  85%|████████▌ | 100/117 [03:10<00:00, 21.37it/s]Fetching 117 files:  90%|████████▉ | 105/117 [03:10<00:00, 24.05it/s]Fetching 117 files:  94%|█████████▍| 110/117 [03:10<00:00, 26.15it/s]Fetching 117 files: 100%|██████████| 117/117 [03:10<00:00, 31.51it/s]Fetching 117 files: 100%|██████████| 117/117 [03:10<00:00,  1.63s/it]
+rubric and checks-judge tasks are judged by claude-opus-5-5 at https://168-107-69-133.sslip.io/ple-9e6323b85559160e/nemo/v1 (JUDGE_* to change)
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                    score  status
+eor-review-corrections  0.104  ok (1413 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.104 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
