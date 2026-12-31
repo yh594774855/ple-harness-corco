@@ -1,0 +1,34 @@
+{
+  "submission": "ple-harness-corco",
+  "model": "google-cloud/gemini-3.8-flash",
+  "score": 0.0,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "claude-opus-5-5",
+  "date": "2026-12-31T05:37:48Z",
+  "submission_dir": "/home/runner/work/ple-harness-corco/ple-harness-corco/entry",
+  "model_base_url": null,
+  "no_export": true,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "wind-diaphragm-shear",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 3634,
+      "trial": "attempt1/jobs/dev/wind-diaphragm-shear__pfsF2LF",
+      "tokens": {
+        "input": 14307257,
+        "cache": 11450688,
+        "output": 464250
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
