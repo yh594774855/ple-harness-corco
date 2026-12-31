@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-31T06:43:41Z",
+  "harness": {
+    "name": "ple-harness-corco",
+    "model_api": "google-cloud/gemini-3.8-flash",
+    "tree": "540522958e797fdd2cd0f496aba62101e4b9be88652a2b62b7ded76c0f3335e7",
+    "files": {
+      ".github/workflows/dev-run.yml": "100644 d3f5d4927c2398dc2755295c940f7294b95c21f4",
+      ".gitignore": "100644 0ee4702d3ea6dc2c70b1e4270165ab0aaeda7d27",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 8d94934172c93013bb8fe1e08323cddd54927e0d",
+      "harness.py": "100644 7bfef909f804ce802e6c06b281bab8aff97a700e",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 61b87855565d8bfa9eac8c426d819b7f85e454ae",
+      "submission.yaml": "100644 68a6ffc75bccecadc4f4559f8b1af8d503984423",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "ba37951adacea2c18a1499981b374daecc1f5c22",
+    "dirty": false
+  },
+  "tasks": {
+    "cooling-water-flush-plan": {
+      "run": "run",
+      "trial": "cooling-water-flush-plan__ERsFXAo",
+      "ended": "ok",
+      "reward": 0.122222,
+      "tree": "540522958e797fdd2cd0f496aba62101e4b9be88652a2b62b7ded76c0f3335e7",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "0fee03b185173d151269355fa065e7201be9ad5b"
+      },
+      "final_message": "43b69b5b85caf90648cf70b7e119622c97c63bcc",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
