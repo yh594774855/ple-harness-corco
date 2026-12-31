@@ -1,0 +1,30 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 73 files:   0%|          | 0/73 [00:00<?, ?it/s]HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/TR-0413_Hydrostatic_Pressure_Chart.pdf
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/TR-0415_Hydrostatic_Pressure_Chart.pdf
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-02_Hydrostatic_Test_Record_partial.csv
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-03_Prefunctional_Checklist_Template.xlsx
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/TR-0412_Hydrostatic_Pressure_Chart.pdf
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-01_Turnover_Milestones_RevB.xlsx
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/Dockerfile
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+HTTP Error 429 thrown while requesting HEAD https://huggingface.co/datasets/google/physical-engineerings-last-exam/resolve/a10b6d1b56534e2b029615b9df903e13d0a20ad7/tasks/cooling-water-flush-plan/environment/extract_world.py
+Rate limited. Waiting 157.0s before retry [Retry 1/5].
+Fetching 73 files:   1%|▏         | 1/73 [02:37<3:08:54, 157.42s/it]Fetching 73 files:  10%|▉         | 7/73 [02:37<18:07, 16.48s/it]   Fetching 73 files:  19%|█▉        | 14/73 [02:37<06:30,  6.62s/it]Fetching 73 files:  26%|██▌       | 19/73 [02:37<03:42,  4.12s/it]Fetching 73 files:  33%|███▎      | 24/73 [02:38<02:11,  2.68s/it]Fetching 73 files:  41%|████      | 30/73 [02:38<01:12,  1.68s/it]Fetching 73 files:  48%|████▊     | 35/73 [02:38<00:44,  1.18s/it]Fetching 73 files:  53%|█████▎    | 39/73 [02:38<00:30,  1.11it/s]Fetching 73 files:  60%|██████    | 44/73 [02:38<00:17,  1.61it/s]Fetching 73 files:  66%|██████▌   | 48/73 [02:39<00:11,  2.16it/s]Fetching 73 files:  71%|███████   | 52/73 [02:39<00:07,  2.89it/s]Fetching 73 files:  81%|████████  | 59/73 [02:39<00:02,  4.74it/s]Fetching 73 files:  88%|████████▊ | 64/73 [02:39<00:01,  6.41it/s]Fetching 73 files:  95%|█████████▍| 69/73 [02:39<00:00,  8.32it/s]Fetching 73 files: 100%|██████████| 73/73 [02:39<00:00,  2.19s/it]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                      score  status
+cooling-water-flush-plan  0.169  ok (1508 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.169 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
