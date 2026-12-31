@@ -1,0 +1,14 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 65 files:   0%|          | 0/65 [00:00<?, ?it/s]Fetching 65 files:   3%|▎         | 2/65 [00:00<00:03, 16.18it/s]Fetching 65 files:   9%|▉         | 6/65 [00:00<00:02, 27.97it/s]Fetching 65 files:  18%|█▊        | 12/65 [00:00<00:01, 41.42it/s]Fetching 65 files:  29%|██▉       | 19/65 [00:00<00:00, 48.67it/s]Fetching 65 files:  40%|████      | 26/65 [00:00<00:00, 55.56it/s]Fetching 65 files:  51%|█████     | 33/65 [00:00<00:00, 56.72it/s]Fetching 65 files:  65%|██████▍   | 42/65 [00:00<00:00, 66.46it/s]Fetching 65 files:  75%|███████▌  | 49/65 [00:00<00:00, 66.23it/s]Fetching 65 files:  86%|████████▌ | 56/65 [00:00<00:00, 63.93it/s]Fetching 65 files:  97%|█████████▋| 63/65 [00:01<00:00, 64.43it/s]Fetching 65 files: 100%|██████████| 65/65 [00:01<00:00, 58.30it/s]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                  score  status
+wind-diaphragm-shear  0.000  ok (2344 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
