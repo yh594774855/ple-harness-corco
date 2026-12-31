@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-31T04:50:55Z",
+  "harness": {
+    "name": "ple-harness-corco",
+    "model_api": "google-cloud/gemini-3.8-flash",
+    "tree": "6510f73db0acd01865704f4e72efe4bae6c3a99623bc3dc4ffebab1451a7e7fa",
+    "files": {
+      ".github/workflows/dev-run.yml": "100644 d3f5d4927c2398dc2755295c940f7294b95c21f4",
+      ".gitignore": "100644 0ee4702d3ea6dc2c70b1e4270165ab0aaeda7d27",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100644 8d94934172c93013bb8fe1e08323cddd54927e0d",
+      "harness.py": "100644 b5c06783bc84a65fefbbb05bfb65dbabe9c6212d",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 61b87855565d8bfa9eac8c426d819b7f85e454ae",
+      "submission.yaml": "100644 68a6ffc75bccecadc4f4559f8b1af8d503984423",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "f30a1722c8982b9197a23f02570b3a991d1c5c0a",
+    "dirty": false
+  },
+  "tasks": {
+    "frame-extension-method": {
+      "run": "run",
+      "trial": "frame-extension-method__jeK7QbD",
+      "ended": "ok",
+      "reward": 0.2877,
+      "tree": "6510f73db0acd01865704f4e72efe4bae6c3a99623bc3dc4ffebab1451a7e7fa",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "9b7355ac1db4d46e869886eb9fcf61c9826d3f69"
+      },
+      "final_message": "1b4ff0fafa85a9a449ffb05b71e6c85a9a6a5f19",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
