@@ -1,0 +1,14 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 151 files:   0%|          | 0/151 [00:00<?, ?it/s]Fetching 151 files:   1%|          | 1/151 [00:00<00:31,  4.79it/s]Fetching 151 files:   6%|▌         | 9/151 [00:00<00:05, 25.73it/s]Fetching 151 files:   8%|▊         | 12/151 [00:00<00:08, 15.46it/s]Fetching 151 files:  12%|█▏        | 18/151 [00:00<00:06, 21.29it/s]Fetching 151 files:  17%|█▋        | 26/151 [00:01<00:04, 28.37it/s]Fetching 151 files:  22%|██▏       | 33/151 [00:01<00:03, 30.03it/s]Fetching 151 files:  25%|██▍       | 37/151 [00:01<00:04, 26.23it/s]Fetching 151 files:  28%|██▊       | 42/151 [00:01<00:04, 25.91it/s]Fetching 151 files:  30%|███       | 46/151 [00:01<00:03, 26.68it/s]Fetching 151 files:  36%|███▌      | 54/151 [00:02<00:03, 31.51it/s]Fetching 151 files:  41%|████      | 62/151 [00:02<00:02, 34.58it/s]Fetching 151 files:  46%|████▋     | 70/151 [00:02<00:02, 37.47it/s]Fetching 151 files:  52%|█████▏    | 78/151 [00:02<00:01, 39.24it/s]Fetching 151 files:  57%|█████▋    | 86/151 [00:02<00:01, 40.88it/s]Fetching 151 files:  62%|██████▏   | 93/151 [00:02<00:01, 45.80it/s]Fetching 151 files:  65%|██████▍   | 98/151 [00:03<00:01, 42.65it/s]Fetching 151 files:  68%|██████▊   | 103/151 [00:03<00:01, 40.71it/s]Fetching 151 files:  73%|███████▎  | 110/151 [00:03<00:00, 41.81it/s]Fetching 151 files:  78%|███████▊  | 118/151 [00:03<00:00, 43.18it/s]Fetching 151 files:  83%|████████▎ | 125/151 [00:03<00:00, 48.22it/s]Fetching 151 files:  87%|████████▋ | 131/151 [00:03<00:00, 47.90it/s]Fetching 151 files:  90%|█████████ | 136/151 [00:03<00:00, 44.99it/s]Fetching 151 files:  93%|█████████▎| 141/151 [00:03<00:00, 44.88it/s]Fetching 151 files:  97%|█████████▋| 147/151 [00:04<00:00, 48.44it/s]Fetching 151 files: 100%|██████████| 151/151 [00:04<00:00, 35.69it/s]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                        score  status
+division-26-specifications  0.000  ok (1267 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.000 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
