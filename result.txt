@@ -1,0 +1,14 @@
+downloading 1 dev task(s) from huggingface.co/datasets/google/physical-engineerings-last-exam (commit a10b6d1b5653) into /home/runner/.cache/plebench/tasks/a10b6d1b56534e2b029615b9df903e13d0a20ad7 ...
+Fetching 74 files:   0%|          | 0/74 [00:00<?, ?it/s]Fetching 74 files:   1%|▏         | 1/74 [00:00<00:14,  5.18it/s]Fetching 74 files:   4%|▍         | 3/74 [00:00<00:07,  8.99it/s]Fetching 74 files:   9%|▉         | 7/74 [00:00<00:04, 16.18it/s]Fetching 74 files:  18%|█▊        | 13/74 [00:00<00:02, 24.96it/s]Fetching 74 files:  23%|██▎       | 17/74 [00:00<00:02, 24.78it/s]Fetching 74 files:  30%|██▉       | 22/74 [00:00<00:01, 26.83it/s]Fetching 74 files:  36%|███▋      | 27/74 [00:01<00:01, 30.03it/s]Fetching 74 files:  42%|████▏     | 31/74 [00:01<00:02, 21.49it/s]Fetching 74 files:  46%|████▌     | 34/74 [00:01<00:02, 18.56it/s]Fetching 74 files:  50%|█████     | 37/74 [00:01<00:01, 19.46it/s]Fetching 74 files:  55%|█████▌    | 41/74 [00:01<00:01, 22.88it/s]Fetching 74 files:  64%|██████▎   | 47/74 [00:02<00:00, 27.53it/s]Fetching 74 files:  70%|███████   | 52/74 [00:02<00:00, 28.65it/s]Fetching 74 files:  77%|███████▋  | 57/74 [00:02<00:00, 29.68it/s]Fetching 74 files:  84%|████████▍ | 62/74 [00:02<00:00, 30.23it/s]Fetching 74 files:  92%|█████████▏| 68/74 [00:02<00:00, 32.60it/s]Fetching 74 files:  99%|█████████▊| 73/74 [00:02<00:00, 27.59it/s]Fetching 74 files: 100%|██████████| 74/74 [00:02<00:00, 25.07it/s]
+building ple-harness-corco ...
+attempt 1: 1 task(s), 1 at a time; Harbor writes /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/attempt1/harbor.log (tail -f it to follow)
+
+task                            score  status
+heat-rejection-life-cycle-cost  0.186  ok (6034 s)
+
+ple-harness-corco (google-cloud/gemini-3.8-flash): 0.186 over 1 task(s)
+results: /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/results.json
+
+artifacts: 1 task(s) in /home/runner/work/ple-harness-corco/ple-harness-corco/out/run/artifacts
+  copy them into your entry with `uv run python -m kit artifacts <entry> --from /home/runner/work/ple-harness-corco/ple-harness-corco/out/run`
+exit=0
