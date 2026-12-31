@@ -1,0 +1,212 @@
+{
+ "judge_model": "claude-opus-5-5-judge",
+ "score": 0.31343283582089554,
+ "weighted_points": 21.0,
+ "possible_weighted_points": 67.0,
+ "criteria": [
+  {
+   "i": 0,
+   "passed": false,
+   "weight": 10.0,
+   "credited": 0.0
+  },
+  {
+   "i": 1,
+   "passed": false,
+   "weight": 10.0,
+   "credited": 0.0
+  },
+  {
+   "i": 2,
+   "passed": false,
+   "weight": 4.0,
+   "credited": 0.0
+  },
+  {
+   "i": 3,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 4,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 5,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 6,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 7,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 8,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 9,
+   "passed": false,
+   "weight": 2.0,
+   "credited": 0.0
+  },
+  {
+   "i": 10,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 11,
+   "passed": false,
+   "weight": 7.0,
+   "credited": 0.0
+  },
+  {
+   "i": 12,
+   "passed": false,
+   "weight": 2.0,
+   "credited": 0.0
+  },
+  {
+   "i": 13,
+   "passed": false,
+   "weight": 2.0,
+   "credited": 0.0
+  },
+  {
+   "i": 14,
+   "passed": false,
+   "weight": 2.0,
+   "credited": 0.0
+  },
+  {
+   "i": 15,
+   "passed": false,
+   "weight": 2.0,
+   "credited": 0.0
+  },
+  {
+   "i": 16,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 17,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 18,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 19,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 20,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 21,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 22,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 23,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 24,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 25,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 26,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 27,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  },
+  {
+   "i": 28,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 29,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 30,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 31,
+   "passed": false,
+   "weight": 1.0,
+   "credited": 0.0
+  },
+  {
+   "i": 32,
+   "passed": true,
+   "weight": 2.0,
+   "credited": 1.0
+  },
+  {
+   "i": 33,
+   "passed": true,
+   "weight": 1.0,
+   "credited": 1.0
+  }
+ ]
+}
